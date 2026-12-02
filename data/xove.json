@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T05:29:49Z",
+  "fetchedAt": "2026-12-02T08:25:52Z",
   "beaches": [
     {
       "id": 2021,
@@ -9,6 +9,53 @@
       "source": "MeteoGalicia",
       "trend": "flat",
       "sources": [
+        {
+          "name": "AEMET",
+          "days": [
+            {
+              "date": "2026-11-24",
+              "t": 14.0
+            },
+            {
+              "date": "2026-11-25",
+              "t": 15.0
+            },
+            {
+              "date": "2026-11-26",
+              "t": 14.0
+            }
+          ],
+          "history": [
+            {
+              "date": "2026-11-17",
+              "t": 14.0
+            },
+            {
+              "date": "2026-11-18",
+              "t": 14.0
+            },
+            {
+              "date": "2026-11-19",
+              "t": 14.0
+            },
+            {
+              "date": "2026-11-20",
+              "t": 14.0
+            },
+            {
+              "date": "2026-11-21",
+              "t": 15.0
+            },
+            {
+              "date": "2026-11-22",
+              "t": 14.0
+            },
+            {
+              "date": "2026-11-23",
+              "t": 14.0
+            }
+          ]
+        },
         {
           "name": "MeteoGalicia",
           "days": [
@@ -67,53 +114,6 @@
           ]
         },
         {
-          "name": "AEMET",
-          "days": [
-            {
-              "date": "2026-11-24",
-              "t": 14.0
-            },
-            {
-              "date": "2026-11-25",
-              "t": 15.0
-            },
-            {
-              "date": "2026-11-26",
-              "t": 14.0
-            }
-          ],
-          "history": [
-            {
-              "date": "2026-11-17",
-              "t": 14.0
-            },
-            {
-              "date": "2026-11-18",
-              "t": 14.0
-            },
-            {
-              "date": "2026-11-19",
-              "t": 14.0
-            },
-            {
-              "date": "2026-11-20",
-              "t": 14.0
-            },
-            {
-              "date": "2026-11-21",
-              "t": 15.0
-            },
-            {
-              "date": "2026-11-22",
-              "t": 14.0
-            },
-            {
-              "date": "2026-11-23",
-              "t": 14.0
-            }
-          ]
-        },
-        {
           "name": "Copernicus",
           "days": [
             {
@@ -161,130 +161,42 @@
           ]
         }
       ],
-      "score": 47,
+      "score": 40,
       "scoreParts": {
         "water": 17,
-        "air": 40,
+        "air": 20,
         "wind": 100,
-        "waves": 12,
+        "waves": 13,
         "rain": 100,
-        "sky": 100
+        "sky": 60
       },
-      "bestHour": 13,
+      "bestHour": 12,
       "scoreWindow": {
-        "from": 11,
-        "to": 15
+        "from": 9,
+        "to": 12
       },
       "scoreDay": "2026-12-02",
       "scoreByDay": {
-        "2026-12-01": {
-          "score": 36,
+        "2026-12-02": {
+          "score": 40,
           "scoreParts": {
             "water": 17,
-            "air": 0,
+            "air": 20,
             "wind": 100,
-            "waves": 10,
+            "waves": 13,
             "rain": 100,
             "sky": 60
           },
-          "bestHour": 18,
+          "bestHour": 12,
           "scoreWindow": {
             "from": 9,
-            "to": 18
+            "to": 12
           },
           "hourParts": {
             "9": {
               "air": 0,
               "wind": 100,
-              "waves": 0,
-              "rain": 100,
-              "sky": 60
-            },
-            "10": {
-              "air": 0,
-              "wind": 100,
-              "waves": 1,
-              "rain": 100,
-              "sky": 60
-            },
-            "11": {
-              "air": 0,
-              "wind": 100,
-              "waves": 0,
-              "rain": 100,
-              "sky": 40
-            },
-            "12": {
-              "air": 0,
-              "wind": 100,
-              "waves": 3,
-              "rain": 100,
-              "sky": 60
-            },
-            "13": {
-              "air": 0,
-              "wind": 100,
-              "waves": 3,
-              "rain": 100,
-              "sky": 60
-            },
-            "14": {
-              "air": 0,
-              "wind": 100,
-              "waves": 6,
-              "rain": 100,
-              "sky": 60
-            },
-            "15": {
-              "air": 0,
-              "wind": 99,
-              "waves": 5,
-              "rain": 100,
-              "sky": 60
-            },
-            "16": {
-              "air": 0,
-              "wind": 100,
-              "waves": 8,
-              "rain": 100,
-              "sky": 60
-            },
-            "17": {
-              "air": 0,
-              "wind": 100,
-              "waves": 7,
-              "rain": 100,
-              "sky": 60
-            },
-            "18": {
-              "air": 0,
-              "wind": 100,
-              "waves": 10,
-              "rain": 100,
-              "sky": 60
-            }
-          }
-        },
-        "2026-12-02": {
-          "score": 47,
-          "scoreParts": {
-            "water": 17,
-            "air": 40,
-            "wind": 100,
-            "waves": 12,
-            "rain": 100,
-            "sky": 100
-          },
-          "bestHour": 13,
-          "scoreWindow": {
-            "from": 11,
-            "to": 15
-          },
-          "hourParts": {
-            "9": {
-              "air": 0,
-              "wind": 92,
-              "waves": 12,
+              "waves": 11,
               "rain": 100,
               "sky": 60
             },
@@ -296,60 +208,236 @@
               "sky": 60
             },
             "11": {
-              "air": 20,
+              "air": 10,
               "wind": 100,
               "waves": 12,
               "rain": 100,
-              "sky": 100
+              "sky": 60
             },
             "12": {
-              "air": 30,
-              "wind": 98,
-              "waves": 14,
+              "air": 20,
+              "wind": 100,
+              "waves": 13,
               "rain": 100,
-              "sky": 100
+              "sky": 60
             },
             "13": {
-              "air": 40,
+              "air": 0,
               "wind": 100,
               "waves": 12,
               "rain": 100,
-              "sky": 100
+              "sky": 40
             },
             "14": {
-              "air": 40,
+              "air": 20,
               "wind": 100,
               "waves": 14,
               "rain": 100,
-              "sky": 100
+              "sky": 60
             },
             "15": {
-              "air": 40,
+              "air": 10,
               "wind": 100,
               "waves": 14,
               "rain": 100,
               "sky": 60
             },
             "16": {
+              "air": 0,
+              "wind": 100,
+              "waves": 16,
+              "rain": 100,
+              "sky": 60
+            },
+            "17": {
+              "air": 0,
+              "wind": 100,
+              "waves": 16,
+              "rain": 100,
+              "sky": 40
+            },
+            "18": {
+              "air": 0,
+              "wind": 100,
+              "waves": 17,
+              "rain": 100,
+              "sky": 40
+            }
+          }
+        },
+        "2026-12-03": {
+          "score": 46,
+          "scoreParts": {
+            "water": 17,
+            "air": 30,
+            "wind": 100,
+            "waves": 15,
+            "rain": 100,
+            "sky": 100
+          },
+          "bestHour": 12,
+          "scoreWindow": {
+            "from": 11,
+            "to": 14
+          },
+          "hourParts": {
+            "9": {
+              "air": 0,
+              "wind": 100,
+              "waves": 15,
+              "rain": 100,
+              "sky": 60
+            },
+            "10": {
+              "air": 0,
+              "wind": 100,
+              "waves": 15,
+              "rain": 100,
+              "sky": 60
+            },
+            "11": {
+              "air": 20,
+              "wind": 100,
+              "waves": 14,
+              "rain": 100,
+              "sky": 60
+            },
+            "12": {
+              "air": 30,
+              "wind": 100,
+              "waves": 15,
+              "rain": 100,
+              "sky": 100
+            },
+            "13": {
+              "air": 30,
+              "wind": 100,
+              "waves": 14,
+              "rain": 100,
+              "sky": 100
+            },
+            "14": {
               "air": 20,
               "wind": 100,
               "waves": 15,
               "rain": 100,
               "sky": 60
             },
-            "17": {
-              "air": 10,
+            "15": {
+              "air": 0,
               "wind": 100,
               "waves": 15,
               "rain": 100,
               "sky": 40
             },
-            "18": {
-              "air": 10,
+            "16": {
+              "air": 0,
               "wind": 100,
               "waves": 16,
               "rain": 100,
               "sky": 40
+            },
+            "17": {
+              "air": 0,
+              "wind": 100,
+              "waves": 16,
+              "rain": 100,
+              "sky": 40
+            },
+            "18": {
+              "air": 0,
+              "wind": 100,
+              "waves": 18,
+              "rain": 100,
+              "sky": 60
+            }
+          }
+        },
+        "2026-12-04": {
+          "score": 43,
+          "scoreParts": {
+            "water": 17,
+            "air": 0,
+            "wind": 100,
+            "waves": 34,
+            "rain": 100,
+            "sky": 100
+          },
+          "bestHour": 10,
+          "scoreWindow": {
+            "from": 9,
+            "to": 18
+          },
+          "hourParts": {
+            "9": {
+              "air": 0,
+              "wind": 100,
+              "waves": 31,
+              "rain": 100,
+              "sky": 100
+            },
+            "10": {
+              "air": 0,
+              "wind": 100,
+              "waves": 34,
+              "rain": 100,
+              "sky": 100
+            },
+            "11": {
+              "air": 10,
+              "wind": 100,
+              "waves": 34,
+              "rain": 100,
+              "sky": 60
+            },
+            "12": {
+              "air": 20,
+              "wind": 100,
+              "waves": 36,
+              "rain": 100,
+              "sky": 60
+            },
+            "13": {
+              "air": 20,
+              "wind": 100,
+              "waves": 37,
+              "rain": 100,
+              "sky": 60
+            },
+            "14": {
+              "air": 20,
+              "wind": 99,
+              "waves": 39,
+              "rain": 100,
+              "sky": 60
+            },
+            "15": {
+              "air": 10,
+              "wind": 100,
+              "waves": 39,
+              "rain": 100,
+              "sky": 60
+            },
+            "16": {
+              "air": 0,
+              "wind": 100,
+              "waves": 40,
+              "rain": 100,
+              "sky": 60
+            },
+            "17": {
+              "air": 0,
+              "wind": 100,
+              "waves": 39,
+              "rain": 100,
+              "sky": 60
+            },
+            "18": {
+              "air": 0,
+              "wind": 100,
+              "waves": 41,
+              "rain": 100,
+              "sky": 60
             }
           }
         }
@@ -358,8 +446,8 @@
       "hourParts": {
         "9": {
           "air": 0,
-          "wind": 92,
-          "waves": 12,
+          "wind": 100,
+          "waves": 11,
           "rain": 100,
           "sky": 60
         },
@@ -371,58 +459,58 @@
           "sky": 60
         },
         "11": {
-          "air": 20,
+          "air": 10,
           "wind": 100,
           "waves": 12,
           "rain": 100,
-          "sky": 100
+          "sky": 60
         },
         "12": {
-          "air": 30,
-          "wind": 98,
-          "waves": 14,
+          "air": 20,
+          "wind": 100,
+          "waves": 13,
           "rain": 100,
-          "sky": 100
+          "sky": 60
         },
         "13": {
-          "air": 40,
+          "air": 0,
           "wind": 100,
           "waves": 12,
           "rain": 100,
-          "sky": 100
+          "sky": 40
         },
         "14": {
-          "air": 40,
+          "air": 20,
           "wind": 100,
           "waves": 14,
           "rain": 100,
-          "sky": 100
+          "sky": 60
         },
         "15": {
-          "air": 40,
+          "air": 10,
           "wind": 100,
           "waves": 14,
           "rain": 100,
           "sky": 60
         },
         "16": {
-          "air": 20,
+          "air": 0,
           "wind": 100,
-          "waves": 15,
+          "waves": 16,
           "rain": 100,
           "sky": 60
         },
         "17": {
-          "air": 10,
+          "air": 0,
           "wind": 100,
-          "waves": 15,
+          "waves": 16,
           "rain": 100,
           "sky": 40
         },
         "18": {
-          "air": 10,
+          "air": 0,
           "wind": 100,
-          "waves": 16,
+          "waves": 17,
           "rain": 100,
           "sky": 40
         }
@@ -550,130 +638,42 @@
           ]
         }
       ],
-      "score": 47,
+      "score": 40,
       "scoreParts": {
         "water": 17,
-        "air": 40,
+        "air": 20,
         "wind": 100,
-        "waves": 12,
+        "waves": 13,
         "rain": 100,
-        "sky": 100
+        "sky": 60
       },
-      "bestHour": 13,
+      "bestHour": 12,
       "scoreWindow": {
-        "from": 11,
-        "to": 15
+        "from": 9,
+        "to": 12
       },
       "scoreDay": "2026-12-02",
       "scoreByDay": {
-        "2026-12-01": {
-          "score": 36,
+        "2026-12-02": {
+          "score": 40,
           "scoreParts": {
             "water": 17,
-            "air": 0,
+            "air": 20,
             "wind": 100,
-            "waves": 10,
+            "waves": 13,
             "rain": 100,
             "sky": 60
           },
-          "bestHour": 18,
+          "bestHour": 12,
           "scoreWindow": {
             "from": 9,
-            "to": 18
+            "to": 12
           },
           "hourParts": {
             "9": {
               "air": 0,
               "wind": 100,
-              "waves": 0,
-              "rain": 100,
-              "sky": 60
-            },
-            "10": {
-              "air": 0,
-              "wind": 100,
-              "waves": 1,
-              "rain": 100,
-              "sky": 60
-            },
-            "11": {
-              "air": 0,
-              "wind": 100,
-              "waves": 0,
-              "rain": 100,
-              "sky": 40
-            },
-            "12": {
-              "air": 0,
-              "wind": 100,
-              "waves": 3,
-              "rain": 100,
-              "sky": 60
-            },
-            "13": {
-              "air": 0,
-              "wind": 100,
-              "waves": 3,
-              "rain": 100,
-              "sky": 60
-            },
-            "14": {
-              "air": 0,
-              "wind": 100,
-              "waves": 6,
-              "rain": 100,
-              "sky": 60
-            },
-            "15": {
-              "air": 0,
-              "wind": 99,
-              "waves": 5,
-              "rain": 100,
-              "sky": 60
-            },
-            "16": {
-              "air": 0,
-              "wind": 100,
-              "waves": 8,
-              "rain": 100,
-              "sky": 60
-            },
-            "17": {
-              "air": 0,
-              "wind": 100,
-              "waves": 7,
-              "rain": 100,
-              "sky": 60
-            },
-            "18": {
-              "air": 0,
-              "wind": 100,
-              "waves": 10,
-              "rain": 100,
-              "sky": 60
-            }
-          }
-        },
-        "2026-12-02": {
-          "score": 47,
-          "scoreParts": {
-            "water": 17,
-            "air": 40,
-            "wind": 100,
-            "waves": 12,
-            "rain": 100,
-            "sky": 100
-          },
-          "bestHour": 13,
-          "scoreWindow": {
-            "from": 11,
-            "to": 15
-          },
-          "hourParts": {
-            "9": {
-              "air": 0,
-              "wind": 92,
-              "waves": 12,
+              "waves": 11,
               "rain": 100,
               "sky": 60
             },
@@ -685,60 +685,236 @@
               "sky": 60
             },
             "11": {
-              "air": 20,
+              "air": 10,
               "wind": 100,
               "waves": 12,
               "rain": 100,
-              "sky": 100
+              "sky": 60
             },
             "12": {
-              "air": 30,
-              "wind": 98,
-              "waves": 14,
+              "air": 20,
+              "wind": 100,
+              "waves": 13,
               "rain": 100,
-              "sky": 100
+              "sky": 60
             },
             "13": {
-              "air": 40,
+              "air": 0,
               "wind": 100,
               "waves": 12,
               "rain": 100,
-              "sky": 100
+              "sky": 40
             },
             "14": {
-              "air": 40,
+              "air": 20,
               "wind": 100,
               "waves": 14,
               "rain": 100,
-              "sky": 100
+              "sky": 60
             },
             "15": {
-              "air": 40,
+              "air": 10,
               "wind": 100,
               "waves": 14,
               "rain": 100,
               "sky": 60
             },
             "16": {
+              "air": 0,
+              "wind": 100,
+              "waves": 16,
+              "rain": 100,
+              "sky": 60
+            },
+            "17": {
+              "air": 0,
+              "wind": 100,
+              "waves": 16,
+              "rain": 100,
+              "sky": 40
+            },
+            "18": {
+              "air": 0,
+              "wind": 100,
+              "waves": 17,
+              "rain": 100,
+              "sky": 40
+            }
+          }
+        },
+        "2026-12-03": {
+          "score": 46,
+          "scoreParts": {
+            "water": 17,
+            "air": 30,
+            "wind": 100,
+            "waves": 15,
+            "rain": 100,
+            "sky": 100
+          },
+          "bestHour": 12,
+          "scoreWindow": {
+            "from": 11,
+            "to": 14
+          },
+          "hourParts": {
+            "9": {
+              "air": 0,
+              "wind": 100,
+              "waves": 15,
+              "rain": 100,
+              "sky": 60
+            },
+            "10": {
+              "air": 0,
+              "wind": 100,
+              "waves": 15,
+              "rain": 100,
+              "sky": 60
+            },
+            "11": {
+              "air": 20,
+              "wind": 100,
+              "waves": 14,
+              "rain": 100,
+              "sky": 60
+            },
+            "12": {
+              "air": 30,
+              "wind": 100,
+              "waves": 15,
+              "rain": 100,
+              "sky": 100
+            },
+            "13": {
+              "air": 30,
+              "wind": 100,
+              "waves": 14,
+              "rain": 100,
+              "sky": 100
+            },
+            "14": {
               "air": 20,
               "wind": 100,
               "waves": 15,
               "rain": 100,
               "sky": 60
             },
-            "17": {
-              "air": 10,
+            "15": {
+              "air": 0,
               "wind": 100,
               "waves": 15,
               "rain": 100,
               "sky": 40
             },
-            "18": {
-              "air": 10,
+            "16": {
+              "air": 0,
               "wind": 100,
               "waves": 16,
               "rain": 100,
               "sky": 40
+            },
+            "17": {
+              "air": 0,
+              "wind": 100,
+              "waves": 16,
+              "rain": 100,
+              "sky": 40
+            },
+            "18": {
+              "air": 0,
+              "wind": 100,
+              "waves": 18,
+              "rain": 100,
+              "sky": 60
+            }
+          }
+        },
+        "2026-12-04": {
+          "score": 43,
+          "scoreParts": {
+            "water": 17,
+            "air": 0,
+            "wind": 100,
+            "waves": 34,
+            "rain": 100,
+            "sky": 100
+          },
+          "bestHour": 10,
+          "scoreWindow": {
+            "from": 9,
+            "to": 18
+          },
+          "hourParts": {
+            "9": {
+              "air": 0,
+              "wind": 100,
+              "waves": 31,
+              "rain": 100,
+              "sky": 100
+            },
+            "10": {
+              "air": 0,
+              "wind": 100,
+              "waves": 34,
+              "rain": 100,
+              "sky": 100
+            },
+            "11": {
+              "air": 10,
+              "wind": 100,
+              "waves": 34,
+              "rain": 100,
+              "sky": 60
+            },
+            "12": {
+              "air": 20,
+              "wind": 100,
+              "waves": 36,
+              "rain": 100,
+              "sky": 60
+            },
+            "13": {
+              "air": 20,
+              "wind": 100,
+              "waves": 37,
+              "rain": 100,
+              "sky": 60
+            },
+            "14": {
+              "air": 20,
+              "wind": 99,
+              "waves": 39,
+              "rain": 100,
+              "sky": 60
+            },
+            "15": {
+              "air": 10,
+              "wind": 100,
+              "waves": 39,
+              "rain": 100,
+              "sky": 60
+            },
+            "16": {
+              "air": 0,
+              "wind": 100,
+              "waves": 40,
+              "rain": 100,
+              "sky": 60
+            },
+            "17": {
+              "air": 0,
+              "wind": 100,
+              "waves": 39,
+              "rain": 100,
+              "sky": 60
+            },
+            "18": {
+              "air": 0,
+              "wind": 100,
+              "waves": 41,
+              "rain": 100,
+              "sky": 60
             }
           }
         }
@@ -747,8 +923,8 @@
       "hourParts": {
         "9": {
           "air": 0,
-          "wind": 92,
-          "waves": 12,
+          "wind": 100,
+          "waves": 11,
           "rain": 100,
           "sky": 60
         },
@@ -760,58 +936,58 @@
           "sky": 60
         },
         "11": {
-          "air": 20,
+          "air": 10,
           "wind": 100,
           "waves": 12,
           "rain": 100,
-          "sky": 100
+          "sky": 60
         },
         "12": {
-          "air": 30,
-          "wind": 98,
-          "waves": 14,
+          "air": 20,
+          "wind": 100,
+          "waves": 13,
           "rain": 100,
-          "sky": 100
+          "sky": 60
         },
         "13": {
-          "air": 40,
+          "air": 0,
           "wind": 100,
           "waves": 12,
           "rain": 100,
-          "sky": 100
+          "sky": 40
         },
         "14": {
-          "air": 40,
+          "air": 20,
           "wind": 100,
           "waves": 14,
           "rain": 100,
-          "sky": 100
+          "sky": 60
         },
         "15": {
-          "air": 40,
+          "air": 10,
           "wind": 100,
           "waves": 14,
           "rain": 100,
           "sky": 60
         },
         "16": {
-          "air": 20,
+          "air": 0,
           "wind": 100,
-          "waves": 15,
+          "waves": 16,
           "rain": 100,
           "sky": 60
         },
         "17": {
-          "air": 10,
+          "air": 0,
           "wind": 100,
-          "waves": 15,
+          "waves": 16,
           "rain": 100,
           "sky": 40
         },
         "18": {
-          "air": 10,
+          "air": 0,
           "wind": 100,
-          "waves": 16,
+          "waves": 17,
           "rain": 100,
           "sky": 40
         }
@@ -939,33 +1115,33 @@
           ]
         }
       ],
-      "score": 42,
+      "score": 40,
       "scoreParts": {
         "water": 17,
-        "air": 10,
+        "air": 0,
         "wind": 100,
-        "waves": 14,
+        "waves": 12,
         "rain": 100,
         "sky": 100
       },
-      "bestHour": 12,
+      "bestHour": 11,
       "scoreWindow": {
-        "from": 10,
-        "to": 15
+        "from": 9,
+        "to": 18
       },
       "scoreDay": "2026-12-02",
       "scoreByDay": {
-        "2026-12-01": {
-          "score": 36,
+        "2026-12-02": {
+          "score": 40,
           "scoreParts": {
             "water": 17,
             "air": 0,
             "wind": 100,
-            "waves": 10,
+            "waves": 12,
             "rain": 100,
-            "sky": 60
+            "sky": 100
           },
-          "bestHour": 18,
+          "bestHour": 11,
           "scoreWindow": {
             "from": 9,
             "to": 18
@@ -974,160 +1150,241 @@
             "9": {
               "air": 0,
               "wind": 100,
-              "waves": 0,
+              "waves": 11,
               "rain": 100,
               "sky": 60
             },
             "10": {
               "air": 0,
               "wind": 100,
-              "waves": 1,
+              "waves": 13,
               "rain": 100,
               "sky": 60
             },
             "11": {
               "air": 0,
               "wind": 100,
-              "waves": 0,
+              "waves": 12,
               "rain": 100,
-              "sky": 40
+              "sky": 100
             },
             "12": {
               "air": 0,
               "wind": 100,
-              "waves": 3,
+              "waves": 13,
               "rain": 100,
               "sky": 60
             },
             "13": {
               "air": 0,
               "wind": 100,
-              "waves": 3,
+              "waves": 12,
               "rain": 100,
-              "sky": 60
+              "sky": 40
             },
             "14": {
               "air": 0,
-              "wind": 97,
-              "waves": 6,
+              "wind": 100,
+              "waves": 14,
+              "rain": 100,
+              "sky": 60
+            },
+            "15": {
+              "air": 0,
+              "wind": 100,
+              "waves": 14,
+              "rain": 100,
+              "sky": 60
+            },
+            "16": {
+              "air": 0,
+              "wind": 100,
+              "waves": 16,
+              "rain": 100,
+              "sky": 60
+            },
+            "17": {
+              "air": 0,
+              "wind": 100,
+              "waves": 16,
+              "rain": 100,
+              "sky": 40
+            },
+            "18": {
+              "air": 10,
+              "wind": 100,
+              "waves": 17,
+              "rain": 100,
+              "sky": 40
+            }
+          }
+        },
+        "2026-12-03": {
+          "score": 42,
+          "scoreParts": {
+            "water": 17,
+            "air": 10,
+            "wind": 100,
+            "waves": 15,
+            "rain": 100,
+            "sky": 100
+          },
+          "bestHour": 12,
+          "scoreWindow": {
+            "from": 12,
+            "to": 13
+          },
+          "hourParts": {
+            "9": {
+              "air": 0,
+              "wind": 100,
+              "waves": 15,
+              "rain": 100,
+              "sky": 60
+            },
+            "10": {
+              "air": 0,
+              "wind": 100,
+              "waves": 15,
+              "rain": 100,
+              "sky": 60
+            },
+            "11": {
+              "air": 0,
+              "wind": 100,
+              "waves": 14,
+              "rain": 100,
+              "sky": 60
+            },
+            "12": {
+              "air": 10,
+              "wind": 100,
+              "waves": 15,
+              "rain": 100,
+              "sky": 100
+            },
+            "13": {
+              "air": 0,
+              "wind": 100,
+              "waves": 14,
+              "rain": 100,
+              "sky": 100
+            },
+            "14": {
+              "air": 0,
+              "wind": 100,
+              "waves": 15,
               "rain": 100,
               "sky": 60
             },
             "15": {
               "air": 0,
               "wind": 96,
-              "waves": 5,
+              "waves": 15,
               "rain": 100,
               "sky": 60
             },
             "16": {
               "air": 0,
-              "wind": 100,
-              "waves": 8,
-              "rain": 100,
-              "sky": 60
-            },
-            "17": {
-              "air": 0,
-              "wind": 100,
-              "waves": 7,
+              "wind": 98,
+              "waves": 16,
               "rain": 100,
               "sky": 60
             },
             "18": {
               "air": 0,
-              "wind": 100,
-              "waves": 10,
+              "wind": 97,
+              "waves": 18,
               "rain": 100,
               "sky": 60
             }
           }
         },
-        "2026-12-02": {
-          "score": 42,
+        "2026-12-04": {
+          "score": 43,
           "scoreParts": {
             "water": 17,
-            "air": 10,
+            "air": 0,
             "wind": 100,
-            "waves": 14,
+            "waves": 34,
             "rain": 100,
             "sky": 100
           },
-          "bestHour": 12,
+          "bestHour": 10,
           "scoreWindow": {
-            "from": 10,
-            "to": 15
+            "from": 9,
+            "to": 18
           },
           "hourParts": {
             "9": {
               "air": 0,
-              "wind": 85,
-              "waves": 12,
+              "wind": 100,
+              "waves": 31,
               "rain": 100,
-              "sky": 60
+              "sky": 100
             },
             "10": {
               "air": 0,
-              "wind": 93,
-              "waves": 13,
+              "wind": 100,
+              "waves": 34,
               "rain": 100,
               "sky": 100
             },
             "11": {
               "air": 0,
               "wind": 100,
-              "waves": 12,
+              "waves": 34,
               "rain": 100,
-              "sky": 100
+              "sky": 60
             },
             "12": {
-              "air": 10,
+              "air": 0,
               "wind": 100,
-              "waves": 14,
+              "waves": 36,
               "rain": 100,
-              "sky": 100
+              "sky": 60
             },
             "13": {
-              "air": 10,
+              "air": 0,
               "wind": 100,
-              "waves": 12,
+              "waves": 37,
               "rain": 100,
-              "sky": 100
+              "sky": 60
             },
             "14": {
-              "air": 10,
+              "air": 0,
               "wind": 100,
-              "waves": 14,
+              "waves": 39,
               "rain": 100,
-              "sky": 100
+              "sky": 60
             },
             "15": {
-              "air": 10,
+              "air": 0,
               "wind": 100,
-              "waves": 14,
+              "waves": 39,
               "rain": 100,
               "sky": 60
             },
             "16": {
-              "air": 10,
+              "air": 0,
               "wind": 100,
-              "waves": 15,
+              "waves": 40,
               "rain": 100,
-              "sky": 40
+              "sky": 60
             },
             "17": {
-              "air": 10,
+              "air": 0,
               "wind": 100,
-              "waves": 15,
+              "waves": 39,
               "rain": 100,
-              "sky": 40
+              "sky": 60
             },
             "18": {
-              "air": 10,
+              "air": 0,
               "wind": 100,
-              "waves": 16,
+              "waves": 41,
               "rain": 100,
-              "sky": 40
+              "sky": 60
             }
           }
         }
@@ -1136,17 +1393,17 @@
       "hourParts": {
         "9": {
           "air": 0,
-          "wind": 85,
-          "waves": 12,
+          "wind": 100,
+          "waves": 11,
           "rain": 100,
           "sky": 60
         },
         "10": {
           "air": 0,
-          "wind": 93,
+          "wind": 100,
           "waves": 13,
           "rain": 100,
-          "sky": 100
+          "sky": 60
         },
         "11": {
           "air": 0,
@@ -1156,51 +1413,51 @@
           "sky": 100
         },
         "12": {
-          "air": 10,
+          "air": 0,
           "wind": 100,
-          "waves": 14,
+          "waves": 13,
           "rain": 100,
-          "sky": 100
+          "sky": 60
         },
         "13": {
-          "air": 10,
+          "air": 0,
           "wind": 100,
           "waves": 12,
           "rain": 100,
-          "sky": 100
+          "sky": 40
         },
         "14": {
-          "air": 10,
+          "air": 0,
           "wind": 100,
           "waves": 14,
           "rain": 100,
-          "sky": 100
+          "sky": 60
         },
         "15": {
-          "air": 10,
+          "air": 0,
           "wind": 100,
           "waves": 14,
           "rain": 100,
           "sky": 60
         },
         "16": {
-          "air": 10,
+          "air": 0,
           "wind": 100,
-          "waves": 15,
+          "waves": 16,
           "rain": 100,
-          "sky": 40
+          "sky": 60
         },
         "17": {
-          "air": 10,
+          "air": 0,
           "wind": 100,
-          "waves": 15,
+          "waves": 16,
           "rain": 100,
           "sky": 40
         },
         "18": {
           "air": 10,
           "wind": 100,
-          "waves": 16,
+          "waves": 17,
           "rain": 100,
           "sky": 40
         }
@@ -1333,33 +1590,209 @@
           ]
         }
       ],
-      "score": 45,
+      "score": 40,
       "scoreParts": {
         "water": 17,
-        "air": 30,
-        "wind": 97,
+        "air": 20,
+        "wind": 100,
         "waves": 14,
         "rain": 100,
-        "sky": 100
+        "sky": 60
       },
       "bestHour": 14,
       "scoreWindow": {
-        "from": 11,
-        "to": 15
+        "from": 14,
+        "to": 18
       },
       "scoreDay": "2026-12-02",
       "scoreByDay": {
-        "2026-12-01": {
-          "score": 36,
+        "2026-12-02": {
+          "score": 40,
           "scoreParts": {
             "water": 17,
-            "air": 0,
+            "air": 20,
             "wind": 100,
-            "waves": 10,
+            "waves": 14,
             "rain": 100,
             "sky": 60
           },
-          "bestHour": 18,
+          "bestHour": 14,
+          "scoreWindow": {
+            "from": 14,
+            "to": 18
+          },
+          "hourParts": {
+            "9": {
+              "air": 0,
+              "wind": 100,
+              "waves": 11,
+              "rain": 100,
+              "sky": 60
+            },
+            "10": {
+              "air": 0,
+              "wind": 100,
+              "waves": 13,
+              "rain": 100,
+              "sky": 60
+            },
+            "11": {
+              "air": 0,
+              "wind": 100,
+              "waves": 12,
+              "rain": 100,
+              "sky": 60
+            },
+            "12": {
+              "air": 0,
+              "wind": 100,
+              "waves": 13,
+              "rain": 100,
+              "sky": 40
+            },
+            "13": {
+              "air": 0,
+              "wind": 100,
+              "waves": 12,
+              "rain": 100,
+              "sky": 40
+            },
+            "14": {
+              "air": 20,
+              "wind": 100,
+              "waves": 14,
+              "rain": 100,
+              "sky": 60
+            },
+            "15": {
+              "air": 20,
+              "wind": 100,
+              "waves": 14,
+              "rain": 100,
+              "sky": 60
+            },
+            "16": {
+              "air": 0,
+              "wind": 100,
+              "waves": 16,
+              "rain": 100,
+              "sky": 60
+            },
+            "17": {
+              "air": 0,
+              "wind": 100,
+              "waves": 16,
+              "rain": 100,
+              "sky": 40
+            },
+            "18": {
+              "air": 0,
+              "wind": 100,
+              "waves": 17,
+              "rain": 100,
+              "sky": 40
+            }
+          }
+        },
+        "2026-12-03": {
+          "score": 42,
+          "scoreParts": {
+            "water": 17,
+            "air": 30,
+            "wind": 100,
+            "waves": 14,
+            "rain": 100,
+            "sky": 60
+          },
+          "bestHour": 13,
+          "scoreWindow": {
+            "from": 11,
+            "to": 14
+          },
+          "hourParts": {
+            "9": {
+              "air": 0,
+              "wind": 100,
+              "waves": 15,
+              "rain": 100,
+              "sky": 60
+            },
+            "10": {
+              "air": 0,
+              "wind": 100,
+              "waves": 15,
+              "rain": 100,
+              "sky": 60
+            },
+            "11": {
+              "air": 10,
+              "wind": 100,
+              "waves": 14,
+              "rain": 100,
+              "sky": 60
+            },
+            "12": {
+              "air": 20,
+              "wind": 100,
+              "waves": 15,
+              "rain": 100,
+              "sky": 60
+            },
+            "13": {
+              "air": 30,
+              "wind": 100,
+              "waves": 14,
+              "rain": 100,
+              "sky": 60
+            },
+            "14": {
+              "air": 30,
+              "wind": 100,
+              "waves": 15,
+              "rain": 100,
+              "sky": 60
+            },
+            "15": {
+              "air": 10,
+              "wind": 100,
+              "waves": 15,
+              "rain": 100,
+              "sky": 40
+            },
+            "16": {
+              "air": 0,
+              "wind": 99,
+              "waves": 16,
+              "rain": 100,
+              "sky": 60
+            },
+            "17": {
+              "air": 0,
+              "wind": 93,
+              "waves": 16,
+              "rain": 100,
+              "sky": 60
+            },
+            "18": {
+              "air": 0,
+              "wind": 96,
+              "waves": 18,
+              "rain": 100,
+              "sky": 60
+            }
+          }
+        },
+        "2026-12-04": {
+          "score": 43,
+          "scoreParts": {
+            "water": 17,
+            "air": 20,
+            "wind": 100,
+            "waves": 37,
+            "rain": 100,
+            "sky": 60
+          },
+          "bestHour": 13,
           "scoreWindow": {
             "from": 9,
             "to": 18
@@ -1367,159 +1800,71 @@
           "hourParts": {
             "9": {
               "air": 0,
-              "wind": 94,
-              "waves": 0,
+              "wind": 100,
+              "waves": 31,
               "rain": 100,
-              "sky": 40
+              "sky": 100
             },
             "10": {
               "air": 0,
               "wind": 100,
-              "waves": 1,
+              "waves": 34,
               "rain": 100,
               "sky": 60
             },
             "11": {
               "air": 0,
               "wind": 100,
-              "waves": 0,
+              "waves": 34,
               "rain": 100,
-              "sky": 40
+              "sky": 60
             },
             "12": {
-              "air": 0,
+              "air": 10,
               "wind": 100,
-              "waves": 3,
+              "waves": 36,
               "rain": 100,
               "sky": 60
             },
             "13": {
-              "air": 0,
-              "wind": 100,
-              "waves": 3,
-              "rain": 100,
-              "sky": 60
-            },
-            "14": {
-              "air": 0,
-              "wind": 100,
-              "waves": 6,
-              "rain": 100,
-              "sky": 60
-            },
-            "15": {
-              "air": 0,
-              "wind": 99,
-              "waves": 5,
-              "rain": 100,
-              "sky": 60
-            },
-            "16": {
-              "air": 0,
-              "wind": 100,
-              "waves": 8,
-              "rain": 100,
-              "sky": 60
-            },
-            "17": {
-              "air": 0,
-              "wind": 100,
-              "waves": 7,
-              "rain": 100,
-              "sky": 60
-            },
-            "18": {
-              "air": 0,
-              "wind": 100,
-              "waves": 10,
-              "rain": 100,
-              "sky": 60
-            }
-          }
-        },
-        "2026-12-02": {
-          "score": 45,
-          "scoreParts": {
-            "water": 17,
-            "air": 30,
-            "wind": 97,
-            "waves": 14,
-            "rain": 100,
-            "sky": 100
-          },
-          "bestHour": 14,
-          "scoreWindow": {
-            "from": 11,
-            "to": 15
-          },
-          "hourParts": {
-            "9": {
-              "air": 0,
-              "wind": 80,
-              "waves": 12,
-              "rain": 100,
-              "sky": 60
-            },
-            "10": {
-              "air": 0,
-              "wind": 74,
-              "waves": 13,
-              "rain": 100,
-              "sky": 100
-            },
-            "11": {
-              "air": 10,
-              "wind": 87,
-              "waves": 12,
-              "rain": 100,
-              "sky": 100
-            },
-            "12": {
               "air": 20,
-              "wind": 79,
-              "waves": 14,
+              "wind": 100,
+              "waves": 37,
               "rain": 100,
-              "sky": 100
-            },
-            "13": {
-              "air": 30,
-              "wind": 82,
-              "waves": 12,
-              "rain": 100,
-              "sky": 100
+              "sky": 60
             },
             "14": {
-              "air": 30,
-              "wind": 97,
-              "waves": 14,
+              "air": 20,
+              "wind": 100,
+              "waves": 39,
               "rain": 100,
-              "sky": 100
+              "sky": 60
             },
             "15": {
-              "air": 30,
+              "air": 10,
               "wind": 100,
-              "waves": 14,
+              "waves": 39,
               "rain": 100,
               "sky": 60
             },
             "16": {
-              "air": 10,
+              "air": 0,
               "wind": 100,
-              "waves": 15,
+              "waves": 40,
               "rain": 100,
-              "sky": 40
+              "sky": 60
             },
             "17": {
-              "air": 10,
+              "air": 0,
               "wind": 100,
-              "waves": 15,
+              "waves": 39,
               "rain": 100,
-              "sky": 40
+              "sky": 60
             },
             "18": {
               "air": 0,
               "wind": 100,
-              "waves": 16,
+              "waves": 41,
               "rain": 100,
               "sky": 60
             }
@@ -1530,73 +1875,73 @@
       "hourParts": {
         "9": {
           "air": 0,
-          "wind": 80,
-          "waves": 12,
+          "wind": 100,
+          "waves": 11,
           "rain": 100,
           "sky": 60
         },
         "10": {
           "air": 0,
-          "wind": 74,
+          "wind": 100,
           "waves": 13,
           "rain": 100,
-          "sky": 100
+          "sky": 60
         },
         "11": {
-          "air": 10,
-          "wind": 87,
+          "air": 0,
+          "wind": 100,
           "waves": 12,
           "rain": 100,
-          "sky": 100
+          "sky": 60
         },
         "12": {
-          "air": 20,
-          "wind": 79,
-          "waves": 14,
+          "air": 0,
+          "wind": 100,
+          "waves": 13,
           "rain": 100,
-          "sky": 100
+          "sky": 40
         },
         "13": {
-          "air": 30,
-          "wind": 82,
+          "air": 0,
+          "wind": 100,
           "waves": 12,
           "rain": 100,
-          "sky": 100
+          "sky": 40
         },
         "14": {
-          "air": 30,
-          "wind": 97,
+          "air": 20,
+          "wind": 100,
           "waves": 14,
           "rain": 100,
-          "sky": 100
+          "sky": 60
         },
         "15": {
-          "air": 30,
+          "air": 20,
           "wind": 100,
           "waves": 14,
           "rain": 100,
           "sky": 60
         },
         "16": {
-          "air": 10,
+          "air": 0,
           "wind": 100,
-          "waves": 15,
+          "waves": 16,
           "rain": 100,
-          "sky": 40
+          "sky": 60
         },
         "17": {
-          "air": 10,
+          "air": 0,
           "wind": 100,
-          "waves": 15,
+          "waves": 16,
           "rain": 100,
           "sky": 40
         },
         "18": {
           "air": 0,
           "wind": 100,
-          "waves": 16,
+          "waves": 17,
           "rain": 100,
-          "sky": 60
+          "sky": 40
         }
       },
       "stopName": "PORTOCELO (MARQUESIÑA) (XOVE)",
@@ -1726,33 +2071,209 @@
           ]
         }
       ],
-      "score": 45,
+      "score": 40,
       "scoreParts": {
         "water": 17,
-        "air": 30,
-        "wind": 97,
+        "air": 20,
+        "wind": 100,
         "waves": 14,
         "rain": 100,
-        "sky": 100
+        "sky": 60
       },
       "bestHour": 14,
       "scoreWindow": {
-        "from": 11,
-        "to": 15
+        "from": 14,
+        "to": 18
       },
       "scoreDay": "2026-12-02",
       "scoreByDay": {
-        "2026-12-01": {
-          "score": 36,
+        "2026-12-02": {
+          "score": 40,
           "scoreParts": {
             "water": 17,
-            "air": 0,
+            "air": 20,
             "wind": 100,
-            "waves": 10,
+            "waves": 14,
             "rain": 100,
             "sky": 60
           },
-          "bestHour": 18,
+          "bestHour": 14,
+          "scoreWindow": {
+            "from": 14,
+            "to": 18
+          },
+          "hourParts": {
+            "9": {
+              "air": 0,
+              "wind": 100,
+              "waves": 11,
+              "rain": 100,
+              "sky": 60
+            },
+            "10": {
+              "air": 0,
+              "wind": 100,
+              "waves": 13,
+              "rain": 100,
+              "sky": 60
+            },
+            "11": {
+              "air": 0,
+              "wind": 100,
+              "waves": 12,
+              "rain": 100,
+              "sky": 60
+            },
+            "12": {
+              "air": 0,
+              "wind": 100,
+              "waves": 13,
+              "rain": 100,
+              "sky": 40
+            },
+            "13": {
+              "air": 0,
+              "wind": 100,
+              "waves": 12,
+              "rain": 100,
+              "sky": 40
+            },
+            "14": {
+              "air": 20,
+              "wind": 100,
+              "waves": 14,
+              "rain": 100,
+              "sky": 60
+            },
+            "15": {
+              "air": 20,
+              "wind": 100,
+              "waves": 14,
+              "rain": 100,
+              "sky": 60
+            },
+            "16": {
+              "air": 0,
+              "wind": 100,
+              "waves": 16,
+              "rain": 100,
+              "sky": 60
+            },
+            "17": {
+              "air": 0,
+              "wind": 100,
+              "waves": 16,
+              "rain": 100,
+              "sky": 40
+            },
+            "18": {
+              "air": 0,
+              "wind": 100,
+              "waves": 17,
+              "rain": 100,
+              "sky": 40
+            }
+          }
+        },
+        "2026-12-03": {
+          "score": 42,
+          "scoreParts": {
+            "water": 17,
+            "air": 30,
+            "wind": 100,
+            "waves": 14,
+            "rain": 100,
+            "sky": 60
+          },
+          "bestHour": 13,
+          "scoreWindow": {
+            "from": 11,
+            "to": 14
+          },
+          "hourParts": {
+            "9": {
+              "air": 0,
+              "wind": 100,
+              "waves": 15,
+              "rain": 100,
+              "sky": 60
+            },
+            "10": {
+              "air": 0,
+              "wind": 100,
+              "waves": 15,
+              "rain": 100,
+              "sky": 60
+            },
+            "11": {
+              "air": 10,
+              "wind": 100,
+              "waves": 14,
+              "rain": 100,
+              "sky": 60
+            },
+            "12": {
+              "air": 20,
+              "wind": 100,
+              "waves": 15,
+              "rain": 100,
+              "sky": 60
+            },
+            "13": {
+              "air": 30,
+              "wind": 100,
+              "waves": 14,
+              "rain": 100,
+              "sky": 60
+            },
+            "14": {
+              "air": 30,
+              "wind": 100,
+              "waves": 15,
+              "rain": 100,
+              "sky": 60
+            },
+            "15": {
+              "air": 10,
+              "wind": 100,
+              "waves": 15,
+              "rain": 100,
+              "sky": 40
+            },
+            "16": {
+              "air": 0,
+              "wind": 99,
+              "waves": 16,
+              "rain": 100,
+              "sky": 60
+            },
+            "17": {
+              "air": 0,
+              "wind": 93,
+              "waves": 16,
+              "rain": 100,
+              "sky": 60
+            },
+            "18": {
+              "air": 0,
+              "wind": 96,
+              "waves": 18,
+              "rain": 100,
+              "sky": 60
+            }
+          }
+        },
+        "2026-12-04": {
+          "score": 43,
+          "scoreParts": {
+            "water": 17,
+            "air": 20,
+            "wind": 100,
+            "waves": 37,
+            "rain": 100,
+            "sky": 60
+          },
+          "bestHour": 13,
           "scoreWindow": {
             "from": 9,
             "to": 18
@@ -1760,159 +2281,71 @@
           "hourParts": {
             "9": {
               "air": 0,
-              "wind": 94,
-              "waves": 0,
+              "wind": 100,
+              "waves": 31,
               "rain": 100,
-              "sky": 40
+              "sky": 100
             },
             "10": {
               "air": 0,
               "wind": 100,
-              "waves": 1,
+              "waves": 34,
               "rain": 100,
               "sky": 60
             },
             "11": {
               "air": 0,
               "wind": 100,
-              "waves": 0,
+              "waves": 34,
               "rain": 100,
-              "sky": 40
+              "sky": 60
             },
             "12": {
-              "air": 0,
+              "air": 10,
               "wind": 100,
-              "waves": 3,
+              "waves": 36,
               "rain": 100,
               "sky": 60
             },
             "13": {
-              "air": 0,
-              "wind": 100,
-              "waves": 3,
-              "rain": 100,
-              "sky": 60
-            },
-            "14": {
-              "air": 0,
-              "wind": 100,
-              "waves": 6,
-              "rain": 100,
-              "sky": 60
-            },
-            "15": {
-              "air": 0,
-              "wind": 99,
-              "waves": 5,
-              "rain": 100,
-              "sky": 60
-            },
-            "16": {
-              "air": 0,
-              "wind": 100,
-              "waves": 8,
-              "rain": 100,
-              "sky": 60
-            },
-            "17": {
-              "air": 0,
-              "wind": 100,
-              "waves": 7,
-              "rain": 100,
-              "sky": 60
-            },
-            "18": {
-              "air": 0,
-              "wind": 100,
-              "waves": 10,
-              "rain": 100,
-              "sky": 60
-            }
-          }
-        },
-        "2026-12-02": {
-          "score": 45,
-          "scoreParts": {
-            "water": 17,
-            "air": 30,
-            "wind": 97,
-            "waves": 14,
-            "rain": 100,
-            "sky": 100
-          },
-          "bestHour": 14,
-          "scoreWindow": {
-            "from": 11,
-            "to": 15
-          },
-          "hourParts": {
-            "9": {
-              "air": 0,
-              "wind": 80,
-              "waves": 12,
-              "rain": 100,
-              "sky": 60
-            },
-            "10": {
-              "air": 0,
-              "wind": 74,
-              "waves": 13,
-              "rain": 100,
-              "sky": 100
-            },
-            "11": {
-              "air": 10,
-              "wind": 87,
-              "waves": 12,
-              "rain": 100,
-              "sky": 100
-            },
-            "12": {
               "air": 20,
-              "wind": 79,
-              "waves": 14,
+              "wind": 100,
+              "waves": 37,
               "rain": 100,
-              "sky": 100
-            },
-            "13": {
-              "air": 30,
-              "wind": 82,
-              "waves": 12,
-              "rain": 100,
-              "sky": 100
+              "sky": 60
             },
             "14": {
-              "air": 30,
-              "wind": 97,
-              "waves": 14,
+              "air": 20,
+              "wind": 100,
+              "waves": 39,
               "rain": 100,
-              "sky": 100
+              "sky": 60
             },
             "15": {
-              "air": 30,
+              "air": 10,
               "wind": 100,
-              "waves": 14,
+              "waves": 39,
               "rain": 100,
               "sky": 60
             },
             "16": {
-              "air": 10,
+              "air": 0,
               "wind": 100,
-              "waves": 15,
+              "waves": 40,
               "rain": 100,
-              "sky": 40
+              "sky": 60
             },
             "17": {
-              "air": 10,
+              "air": 0,
               "wind": 100,
-              "waves": 15,
+              "waves": 39,
               "rain": 100,
-              "sky": 40
+              "sky": 60
             },
             "18": {
               "air": 0,
               "wind": 100,
-              "waves": 16,
+              "waves": 41,
               "rain": 100,
               "sky": 60
             }
@@ -1923,73 +2356,73 @@
       "hourParts": {
         "9": {
           "air": 0,
-          "wind": 80,
-          "waves": 12,
+          "wind": 100,
+          "waves": 11,
           "rain": 100,
           "sky": 60
         },
         "10": {
           "air": 0,
-          "wind": 74,
+          "wind": 100,
           "waves": 13,
           "rain": 100,
-          "sky": 100
+          "sky": 60
         },
         "11": {
-          "air": 10,
-          "wind": 87,
+          "air": 0,
+          "wind": 100,
           "waves": 12,
           "rain": 100,
-          "sky": 100
+          "sky": 60
         },
         "12": {
-          "air": 20,
-          "wind": 79,
-          "waves": 14,
+          "air": 0,
+          "wind": 100,
+          "waves": 13,
           "rain": 100,
-          "sky": 100
+          "sky": 40
         },
         "13": {
-          "air": 30,
-          "wind": 82,
+          "air": 0,
+          "wind": 100,
           "waves": 12,
           "rain": 100,
-          "sky": 100
+          "sky": 40
         },
         "14": {
-          "air": 30,
-          "wind": 97,
+          "air": 20,
+          "wind": 100,
           "waves": 14,
           "rain": 100,
-          "sky": 100
+          "sky": 60
         },
         "15": {
-          "air": 30,
+          "air": 20,
           "wind": 100,
           "waves": 14,
           "rain": 100,
           "sky": 60
         },
         "16": {
-          "air": 10,
+          "air": 0,
           "wind": 100,
-          "waves": 15,
+          "waves": 16,
           "rain": 100,
-          "sky": 40
+          "sky": 60
         },
         "17": {
-          "air": 10,
+          "air": 0,
           "wind": 100,
-          "waves": 15,
+          "waves": 16,
           "rain": 100,
           "sky": 40
         },
         "18": {
           "air": 0,
           "wind": 100,
-          "waves": 16,
+          "waves": 17,
           "rain": 100,
-          "sky": 60
+          "sky": 40
         }
       },
       "stopName": "PORTOCELO (MARQUESIÑA) (XOVE)",
@@ -2012,61 +2445,6 @@
       "source": "MeteoGalicia",
       "trend": "flat",
       "sources": [
-        {
-          "name": "MeteoSIX",
-          "days": [
-            {
-              "date": "2026-11-29",
-              "t": 15.0
-            },
-            {
-              "date": "2026-11-30",
-              "t": 15.0
-            },
-            {
-              "date": "2026-12-01",
-              "t": 15.0
-            },
-            {
-              "date": "2026-12-02",
-              "t": 15.0
-            },
-            {
-              "date": "2026-12-03",
-              "t": 15.0
-            }
-          ],
-          "history": [
-            {
-              "date": "2026-11-22",
-              "t": 15.0
-            },
-            {
-              "date": "2026-11-23",
-              "t": 15.0
-            },
-            {
-              "date": "2026-11-24",
-              "t": 15.0
-            },
-            {
-              "date": "2026-11-25",
-              "t": 15.0
-            },
-            {
-              "date": "2026-11-26",
-              "t": 15.0
-            },
-            {
-              "date": "2026-11-27",
-              "t": 15.0
-            },
-            {
-              "date": "2026-11-28",
-              "t": 15.0
-            }
-          ]
-        },
         {
           "name": "MeteoGalicia",
           "days": [
@@ -2170,278 +2548,409 @@
               "t": 14.6
             }
           ]
+        },
+        {
+          "name": "MeteoSIX",
+          "days": [
+            {
+              "date": "2026-12-02",
+              "t": 15.0
+            },
+            {
+              "date": "2026-12-03",
+              "t": 15.0
+            },
+            {
+              "date": "2026-12-04",
+              "t": 15.0
+            },
+            {
+              "date": "2026-12-05",
+              "t": 15.0
+            }
+          ],
+          "history": [
+            {
+              "date": "2026-11-25",
+              "t": 15.0
+            },
+            {
+              "date": "2026-11-26",
+              "t": 15.0
+            },
+            {
+              "date": "2026-11-27",
+              "t": 15.0
+            },
+            {
+              "date": "2026-11-28",
+              "t": 15.0
+            },
+            {
+              "date": "2026-11-29",
+              "t": 15.0
+            }
+          ]
         }
       ],
-      "score": 43,
+      "score": 40,
       "scoreParts": {
         "water": 17,
-        "air": 30,
-        "wind": 86,
+        "air": 20,
+        "wind": 100,
         "waves": 14,
         "rain": 100,
-        "sky": 100
+        "sky": 60
       },
       "bestHour": 14,
       "scoreWindow": {
-        "from": 11,
-        "to": 15
+        "from": 14,
+        "to": 18
       },
       "scoreDay": "2026-12-02",
       "scoreByDay": {
-        "2026-12-01": {
-          "score": 37,
+        "2026-12-02": {
+          "score": 40,
           "scoreParts": {
             "water": 17,
-            "air": 10,
+            "air": 20,
             "wind": 100,
-            "waves": 6,
+            "waves": 14,
             "rain": 100,
             "sky": 60
           },
           "bestHour": 14,
           "scoreWindow": {
-            "from": 9,
+            "from": 14,
             "to": 18
           },
           "hourParts": {
             "9": {
               "air": 0,
               "wind": 100,
-              "waves": 0,
+              "waves": 11,
               "rain": 100,
               "sky": 60
             },
             "10": {
               "air": 0,
               "wind": 100,
-              "waves": 1,
+              "waves": 13,
               "rain": 100,
               "sky": 60
             },
             "11": {
               "air": 0,
               "wind": 100,
-              "waves": 0,
+              "waves": 12,
               "rain": 100,
-              "sky": 60
+              "sky": 40
             },
             "12": {
               "air": 0,
               "wind": 100,
-              "waves": 3,
+              "waves": 13,
               "rain": 100,
-              "sky": 60
+              "sky": 40
             },
             "13": {
               "air": 0,
               "wind": 100,
-              "waves": 3,
+              "waves": 12,
               "rain": 100,
-              "sky": 60
+              "sky": 40
             },
             "14": {
-              "air": 10,
+              "air": 20,
               "wind": 100,
-              "waves": 6,
+              "waves": 14,
               "rain": 100,
               "sky": 60
             },
             "15": {
-              "air": 10,
+              "air": 20,
               "wind": 100,
-              "waves": 5,
+              "waves": 14,
               "rain": 100,
               "sky": 60
             },
             "16": {
-              "air": 0,
+              "air": 10,
               "wind": 100,
-              "waves": 8,
+              "waves": 16,
               "rain": 100,
               "sky": 60
             },
             "17": {
               "air": 0,
               "wind": 100,
-              "waves": 7,
+              "waves": 16,
+              "rain": 100,
+              "sky": 40
+            },
+            "18": {
+              "air": 0,
+              "wind": 100,
+              "waves": 17,
+              "rain": 100,
+              "sky": 40
+            }
+          }
+        },
+        "2026-12-03": {
+          "score": 46,
+          "scoreParts": {
+            "water": 17,
+            "air": 30,
+            "wind": 100,
+            "waves": 15,
+            "rain": 100,
+            "sky": 100
+          },
+          "bestHour": 12,
+          "scoreWindow": {
+            "from": 11,
+            "to": 14
+          },
+          "hourParts": {
+            "9": {
+              "air": 0,
+              "wind": 100,
+              "waves": 15,
+              "rain": 100,
+              "sky": 60
+            },
+            "10": {
+              "air": 0,
+              "wind": 100,
+              "waves": 15,
+              "rain": 100,
+              "sky": 60
+            },
+            "11": {
+              "air": 20,
+              "wind": 100,
+              "waves": 14,
+              "rain": 100,
+              "sky": 60
+            },
+            "12": {
+              "air": 30,
+              "wind": 100,
+              "waves": 15,
+              "rain": 100,
+              "sky": 100
+            },
+            "13": {
+              "air": 30,
+              "wind": 100,
+              "waves": 14,
+              "rain": 100,
+              "sky": 60
+            },
+            "14": {
+              "air": 30,
+              "wind": 100,
+              "waves": 15,
+              "rain": 100,
+              "sky": 60
+            },
+            "15": {
+              "air": 10,
+              "wind": 100,
+              "waves": 15,
+              "rain": 100,
+              "sky": 40
+            },
+            "17": {
+              "air": 0,
+              "wind": 100,
+              "waves": 16,
+              "rain": 100,
+              "sky": 60
+            },
+            "18": {
+              "air": 0,
+              "wind": 94,
+              "waves": 18,
+              "rain": 100,
+              "sky": 60
+            }
+          }
+        },
+        "2026-12-04": {
+          "score": 47,
+          "scoreParts": {
+            "water": 17,
+            "air": 20,
+            "wind": 100,
+            "waves": 37,
+            "rain": 100,
+            "sky": 100
+          },
+          "bestHour": 13,
+          "scoreWindow": {
+            "from": 13,
+            "to": 14
+          },
+          "hourParts": {
+            "9": {
+              "air": 0,
+              "wind": 100,
+              "waves": 31,
+              "rain": 100,
+              "sky": 60
+            },
+            "10": {
+              "air": 0,
+              "wind": 100,
+              "waves": 34,
+              "rain": 100,
+              "sky": 60
+            },
+            "11": {
+              "air": 0,
+              "wind": 100,
+              "waves": 34,
+              "rain": 100,
+              "sky": 60
+            },
+            "12": {
+              "air": 10,
+              "wind": 100,
+              "waves": 36,
+              "rain": 100,
+              "sky": 60
+            },
+            "13": {
+              "air": 20,
+              "wind": 100,
+              "waves": 37,
+              "rain": 100,
+              "sky": 100
+            },
+            "14": {
+              "air": 20,
+              "wind": 100,
+              "waves": 39,
+              "rain": 100,
+              "sky": 60
+            },
+            "15": {
+              "air": 10,
+              "wind": 100,
+              "waves": 39,
+              "rain": 100,
+              "sky": 60
+            },
+            "16": {
+              "air": 0,
+              "wind": 100,
+              "waves": 40,
+              "rain": 100,
+              "sky": 40
+            },
+            "17": {
+              "air": 0,
+              "wind": 100,
+              "waves": 39,
               "rain": 100,
               "sky": 60
             },
             "18": {
               "air": 0,
               "wind": 100,
-              "waves": 10,
+              "waves": 41,
               "rain": 100,
               "sky": 60
             }
           }
         },
-        "2026-12-02": {
-          "score": 43,
+        "2026-12-05": {
+          "score": 40,
           "scoreParts": {
             "water": 17,
-            "air": 30,
-            "wind": 86,
-            "waves": 14,
+            "air": 20,
+            "wind": 100,
+            "waves": 13,
             "rain": 100,
-            "sky": 100
+            "sky": 60
           },
-          "bestHour": 14,
+          "bestHour": 13,
           "scoreWindow": {
-            "from": 11,
+            "from": 12,
             "to": 15
           },
           "hourParts": {
             "9": {
               "air": 0,
-              "wind": 77,
-              "waves": 12,
-              "rain": 100,
-              "sky": 60
-            },
-            "10": {
-              "air": 0,
-              "wind": 77,
-              "waves": 13,
-              "rain": 100,
-              "sky": 60
-            },
-            "11": {
-              "air": 10,
-              "wind": 87,
-              "waves": 12,
-              "rain": 100,
-              "sky": 100
-            },
-            "12": {
-              "air": 20,
-              "wind": 77,
-              "waves": 14,
-              "rain": 100,
-              "sky": 100
-            },
-            "13": {
-              "air": 20,
-              "wind": 81,
-              "waves": 12,
-              "rain": 100,
-              "sky": 100
-            },
-            "14": {
-              "air": 30,
-              "wind": 86,
-              "waves": 14,
-              "rain": 100,
-              "sky": 100
-            },
-            "15": {
-              "air": 30,
-              "wind": 95,
-              "waves": 14,
-              "rain": 100,
-              "sky": 60
-            },
-            "16": {
-              "air": 10,
-              "wind": 85,
-              "waves": 15,
-              "rain": 100,
-              "sky": 40
-            },
-            "17": {
-              "air": 10,
-              "wind": 93,
-              "waves": 15,
-              "rain": 100,
-              "sky": 40
-            },
-            "18": {
-              "air": 0,
-              "wind": 85,
+              "wind": 100,
               "waves": 16,
               "rain": 100,
               "sky": 60
-            }
-          }
-        },
-        "2026-12-03": {
-          "score": 41,
-          "scoreParts": {
-            "water": 17,
-            "air": 30,
-            "wind": 95,
-            "waves": 13,
-            "rain": 100,
-            "sky": 60
-          },
-          "bestHour": 12,
-          "scoreWindow": {
-            "from": 12,
-            "to": 12
-          },
-          "hourParts": {
-            "9": {
-              "air": 10,
-              "wind": 91,
-              "waves": 12,
-              "rain": 100,
-              "sky": 40
             },
             "10": {
               "air": 0,
-              "wind": 90,
-              "waves": 13,
-              "rain": 29,
-              "sky": 25
+              "wind": 100,
+              "waves": 17,
+              "rain": 100,
+              "sky": 40
             },
             "11": {
-              "air": 20,
-              "wind": 95,
-              "waves": 12,
-              "rain": 78,
-              "sky": 25
+              "air": 0,
+              "wind": 100,
+              "waves": 15,
+              "rain": 100,
+              "sky": 40
             },
             "12": {
-              "air": 30,
-              "wind": 95,
+              "air": 10,
+              "wind": 99,
+              "waves": 16,
+              "rain": 100,
+              "sky": 60
+            },
+            "13": {
+              "air": 20,
+              "wind": 100,
               "waves": 13,
               "rain": 100,
               "sky": 60
             },
             "14": {
-              "air": 10,
-              "wind": 100,
-              "waves": 13,
-              "rain": 72,
-              "sky": 10
-            },
-            "15": {
               "air": 20,
-              "wind": 100,
-              "waves": 12,
-              "rain": 100,
-              "sky": 60
-            },
-            "16": {
-              "air": 10,
-              "wind": 100,
-              "waves": 13,
-              "rain": 100,
-              "sky": 60
-            },
-            "17": {
-              "air": 0,
-              "wind": 100,
-              "waves": 13,
-              "rain": 100,
-              "sky": 60
-            },
-            "18": {
-              "air": 0,
               "wind": 100,
               "waves": 14,
               "rain": 100,
               "sky": 60
+            },
+            "15": {
+              "air": 10,
+              "wind": 97,
+              "waves": 11,
+              "rain": 100,
+              "sky": 40
+            },
+            "16": {
+              "air": 0,
+              "wind": 98,
+              "waves": 13,
+              "rain": 100,
+              "sky": 40
+            },
+            "17": {
+              "air": 0,
+              "wind": 96,
+              "waves": 10,
+              "rain": 100,
+              "sky": 40
+            },
+            "18": {
+              "air": 0,
+              "wind": 98,
+              "waves": 12,
+              "rain": 100,
+              "sky": 40
             }
           }
         }
@@ -2450,73 +2959,73 @@
       "hourParts": {
         "9": {
           "air": 0,
-          "wind": 77,
-          "waves": 12,
+          "wind": 100,
+          "waves": 11,
           "rain": 100,
           "sky": 60
         },
         "10": {
           "air": 0,
-          "wind": 77,
+          "wind": 100,
           "waves": 13,
           "rain": 100,
           "sky": 60
         },
         "11": {
-          "air": 10,
-          "wind": 87,
+          "air": 0,
+          "wind": 100,
           "waves": 12,
           "rain": 100,
-          "sky": 100
+          "sky": 40
         },
         "12": {
-          "air": 20,
-          "wind": 77,
-          "waves": 14,
+          "air": 0,
+          "wind": 100,
+          "waves": 13,
           "rain": 100,
-          "sky": 100
+          "sky": 40
         },
         "13": {
-          "air": 20,
-          "wind": 81,
+          "air": 0,
+          "wind": 100,
           "waves": 12,
           "rain": 100,
-          "sky": 100
+          "sky": 40
         },
         "14": {
-          "air": 30,
-          "wind": 86,
+          "air": 20,
+          "wind": 100,
           "waves": 14,
           "rain": 100,
-          "sky": 100
+          "sky": 60
         },
         "15": {
-          "air": 30,
-          "wind": 95,
+          "air": 20,
+          "wind": 100,
           "waves": 14,
           "rain": 100,
           "sky": 60
         },
         "16": {
           "air": 10,
-          "wind": 85,
-          "waves": 15,
+          "wind": 100,
+          "waves": 16,
           "rain": 100,
-          "sky": 40
+          "sky": 60
         },
         "17": {
-          "air": 10,
-          "wind": 93,
-          "waves": 15,
+          "air": 0,
+          "wind": 100,
+          "waves": 16,
           "rain": 100,
           "sky": 40
         },
         "18": {
           "air": 0,
-          "wind": 85,
-          "waves": 16,
+          "wind": 100,
+          "waves": 17,
           "rain": 100,
-          "sky": 60
+          "sky": 40
         }
       },
       "stopName": "CERANZOS (XOVE)",
@@ -2540,63 +3049,6 @@
       "source": "MeteoGalicia",
       "trend": "flat",
       "sources": [
-        {
-          "name": "MeteoGalicia",
-          "days": [
-            {
-              "date": "2026-12-02",
-              "t": 15.0,
-              "uv": 2
-            },
-            {
-              "date": "2026-12-03",
-              "t": 15.0,
-              "uv": 2
-            },
-            {
-              "date": "2026-12-04",
-              "t": 15.0,
-              "uv": 1
-            }
-          ],
-          "history": [
-            {
-              "date": "2026-11-25",
-              "t": 15.0,
-              "uv": 1
-            },
-            {
-              "date": "2026-11-26",
-              "t": 15.0,
-              "uv": 2
-            },
-            {
-              "date": "2026-11-27",
-              "t": 15.0,
-              "uv": 2
-            },
-            {
-              "date": "2026-11-28",
-              "t": 15.0,
-              "uv": 2
-            },
-            {
-              "date": "2026-11-29",
-              "t": 15.0,
-              "uv": 2
-            },
-            {
-              "date": "2026-11-30",
-              "t": 15.0,
-              "uv": 2
-            },
-            {
-              "date": "2026-12-01",
-              "t": 15.0,
-              "uv": 2
-            }
-          ]
-        },
         {
           "name": "AEMET",
           "days": [
@@ -2645,57 +3097,59 @@
           ]
         },
         {
-          "name": "MeteoSIX",
+          "name": "MeteoGalicia",
           "days": [
             {
-              "date": "2026-11-29",
-              "t": 15.0
-            },
-            {
-              "date": "2026-11-30",
-              "t": 15.0
-            },
-            {
-              "date": "2026-12-01",
-              "t": 15.0
-            },
-            {
               "date": "2026-12-02",
-              "t": 15.0
+              "t": 15.0,
+              "uv": 2
             },
             {
               "date": "2026-12-03",
-              "t": 15.0
+              "t": 15.0,
+              "uv": 2
+            },
+            {
+              "date": "2026-12-04",
+              "t": 15.0,
+              "uv": 1
             }
           ],
           "history": [
             {
-              "date": "2026-11-22",
-              "t": 15.0
-            },
-            {
-              "date": "2026-11-23",
-              "t": 15.0
-            },
-            {
-              "date": "2026-11-24",
-              "t": 15.0
-            },
-            {
               "date": "2026-11-25",
-              "t": 15.0
+              "t": 15.0,
+              "uv": 1
             },
             {
               "date": "2026-11-26",
-              "t": 15.0
+              "t": 15.0,
+              "uv": 2
             },
             {
               "date": "2026-11-27",
-              "t": 15.0
+              "t": 15.0,
+              "uv": 2
             },
             {
               "date": "2026-11-28",
-              "t": 15.0
+              "t": 15.0,
+              "uv": 2
+            },
+            {
+              "date": "2026-11-29",
+              "t": 15.0,
+              "uv": 2
+            },
+            {
+              "date": "2026-11-30",
+              "t": 15.0,
+              "uv": 2
+            },
+            {
+              "date": "2026-12-01",
+              "t": 15.0,
+              "uv": 2
             }
           ]
         },
@@ -2745,233 +3199,378 @@
               "t": 14.6
             }
           ]
+        },
+        {
+          "name": "MeteoSIX",
+          "days": [
+            {
+              "date": "2026-12-02",
+              "t": 15.0
+            },
+            {
+              "date": "2026-12-03",
+              "t": 15.0
+            },
+            {
+              "date": "2026-12-04",
+              "t": 15.0
+            },
+            {
+              "date": "2026-12-05",
+              "t": 15.0
+            }
+          ],
+          "history": [
+            {
+              "date": "2026-11-25",
+              "t": 15.0
+            },
+            {
+              "date": "2026-11-26",
+              "t": 15.0
+            },
+            {
+              "date": "2026-11-27",
+              "t": 15.0
+            },
+            {
+              "date": "2026-11-28",
+              "t": 15.0
+            },
+            {
+              "date": "2026-11-29",
+              "t": 15.0
+            }
+          ]
         }
       ],
-      "score": 43,
+      "score": 40,
       "scoreParts": {
         "water": 17,
-        "air": 30,
-        "wind": 86,
+        "air": 20,
+        "wind": 100,
         "waves": 14,
         "rain": 100,
-        "sky": 100
+        "sky": 60
       },
       "bestHour": 14,
       "scoreWindow": {
-        "from": 11,
-        "to": 15
+        "from": 14,
+        "to": 18
       },
       "scoreDay": "2026-12-02",
       "scoreByDay": {
-        "2026-12-01": {
-          "score": 37,
+        "2026-12-02": {
+          "score": 40,
           "scoreParts": {
             "water": 17,
-            "air": 10,
+            "air": 20,
             "wind": 100,
-            "waves": 6,
+            "waves": 14,
             "rain": 100,
             "sky": 60
           },
           "bestHour": 14,
           "scoreWindow": {
-            "from": 9,
+            "from": 14,
             "to": 18
           },
           "hourParts": {
             "9": {
               "air": 0,
               "wind": 100,
-              "waves": 0,
+              "waves": 11,
               "rain": 100,
               "sky": 60
             },
             "10": {
               "air": 0,
               "wind": 100,
-              "waves": 1,
-              "rain": 100,
-              "sky": 60
-            },
-            "11": {
-              "air": 0,
-              "wind": 100,
-              "waves": 0,
-              "rain": 100,
-              "sky": 60
-            },
-            "12": {
-              "air": 0,
-              "wind": 100,
-              "waves": 3,
-              "rain": 100,
-              "sky": 60
-            },
-            "13": {
-              "air": 10,
-              "wind": 100,
-              "waves": 3,
-              "rain": 100,
-              "sky": 60
-            },
-            "14": {
-              "air": 10,
-              "wind": 100,
-              "waves": 6,
-              "rain": 100,
-              "sky": 60
-            },
-            "15": {
-              "air": 10,
-              "wind": 100,
-              "waves": 5,
-              "rain": 100,
-              "sky": 60
-            },
-            "16": {
-              "air": 0,
-              "wind": 100,
-              "waves": 8,
-              "rain": 100,
-              "sky": 60
-            },
-            "17": {
-              "air": 0,
-              "wind": 100,
-              "waves": 7,
-              "rain": 100,
-              "sky": 60
-            },
-            "18": {
-              "air": 0,
-              "wind": 100,
-              "waves": 10,
-              "rain": 100,
-              "sky": 60
-            }
-          }
-        },
-        "2026-12-02": {
-          "score": 43,
-          "scoreParts": {
-            "water": 17,
-            "air": 30,
-            "wind": 86,
-            "waves": 14,
-            "rain": 100,
-            "sky": 100
-          },
-          "bestHour": 14,
-          "scoreWindow": {
-            "from": 11,
-            "to": 15
-          },
-          "hourParts": {
-            "9": {
-              "air": 0,
-              "wind": 65,
-              "waves": 12,
-              "rain": 100,
-              "sky": 60
-            },
-            "10": {
-              "air": 0,
-              "wind": 69,
               "waves": 13,
               "rain": 100,
-              "sky": 100
+              "sky": 60
             },
             "11": {
-              "air": 10,
-              "wind": 89,
+              "air": 0,
+              "wind": 97,
               "waves": 12,
               "rain": 100,
-              "sky": 100
+              "sky": 40
             },
             "12": {
-              "air": 20,
-              "wind": 81,
-              "waves": 14,
+              "air": 0,
+              "wind": 100,
+              "waves": 13,
               "rain": 100,
-              "sky": 100
+              "sky": 40
             },
             "13": {
-              "air": 20,
-              "wind": 81,
+              "air": 0,
+              "wind": 100,
               "waves": 12,
               "rain": 100,
-              "sky": 100
+              "sky": 40
             },
             "14": {
-              "air": 30,
-              "wind": 86,
+              "air": 20,
+              "wind": 100,
               "waves": 14,
               "rain": 100,
-              "sky": 100
+              "sky": 60
             },
             "15": {
               "air": 20,
-              "wind": 95,
+              "wind": 100,
               "waves": 14,
               "rain": 100,
               "sky": 60
             },
             "16": {
               "air": 10,
-              "wind": 81,
-              "waves": 15,
-              "rain": 100,
-              "sky": 40
-            },
-            "17": {
-              "air": 10,
-              "wind": 90,
-              "waves": 15,
-              "rain": 100,
-              "sky": 40
-            },
-            "18": {
-              "air": 0,
-              "wind": 72,
+              "wind": 100,
               "waves": 16,
               "rain": 100,
               "sky": 60
+            },
+            "17": {
+              "air": 0,
+              "wind": 100,
+              "waves": 16,
+              "rain": 100,
+              "sky": 40
+            },
+            "18": {
+              "air": 0,
+              "wind": 100,
+              "waves": 17,
+              "rain": 100,
+              "sky": 40
             }
           }
         },
         "2026-12-03": {
-          "score": 40,
+          "score": 42,
           "scoreParts": {
             "water": 17,
             "air": 30,
-            "wind": 92,
-            "waves": 13,
+            "wind": 100,
+            "waves": 15,
             "rain": 100,
             "sky": 60
           },
           "bestHour": 12,
           "scoreWindow": {
-            "from": 12,
-            "to": 12
+            "from": 11,
+            "to": 16
           },
           "hourParts": {
+            "9": {
+              "air": 0,
+              "wind": 100,
+              "waves": 15,
+              "rain": 100,
+              "sky": 60
+            },
             "10": {
-              "air": 10,
-              "wind": 88,
-              "waves": 13,
-              "rain": 7,
-              "sky": 10
+              "air": 0,
+              "wind": 100,
+              "waves": 15,
+              "rain": 100,
+              "sky": 60
             },
             "11": {
-              "air": 20,
-              "wind": 90,
-              "waves": 12,
-              "rain": 66,
-              "sky": 25
+              "air": 10,
+              "wind": 100,
+              "waves": 14,
+              "rain": 100,
+              "sky": 60
             },
             "12": {
               "air": 30,
-              "wind": 92,
+              "wind": 100,
+              "waves": 15,
+              "rain": 100,
+              "sky": 60
+            },
+            "13": {
+              "air": 30,
+              "wind": 100,
+              "waves": 14,
+              "rain": 100,
+              "sky": 60
+            },
+            "14": {
+              "air": 30,
+              "wind": 100,
+              "waves": 15,
+              "rain": 100,
+              "sky": 60
+            },
+            "15": {
+              "air": 20,
+              "wind": 100,
+              "waves": 15,
+              "rain": 100,
+              "sky": 60
+            },
+            "16": {
+              "air": 10,
+              "wind": 100,
+              "waves": 16,
+              "rain": 100,
+              "sky": 60
+            },
+            "17": {
+              "air": 0,
+              "wind": 100,
+              "waves": 16,
+              "rain": 100,
+              "sky": 60
+            },
+            "18": {
+              "air": 0,
+              "wind": 96,
+              "waves": 18,
+              "rain": 100,
+              "sky": 60
+            }
+          }
+        },
+        "2026-12-04": {
+          "score": 45,
+          "scoreParts": {
+            "water": 17,
+            "air": 10,
+            "wind": 100,
+            "waves": 37,
+            "rain": 100,
+            "sky": 100
+          },
+          "bestHour": 13,
+          "scoreWindow": {
+            "from": 12,
+            "to": 18
+          },
+          "hourParts": {
+            "9": {
+              "air": 0,
+              "wind": 100,
+              "waves": 31,
+              "rain": 100,
+              "sky": 60
+            },
+            "10": {
+              "air": 0,
+              "wind": 100,
+              "waves": 34,
+              "rain": 100,
+              "sky": 60
+            },
+            "11": {
+              "air": 0,
+              "wind": 100,
+              "waves": 34,
+              "rain": 100,
+              "sky": 60
+            },
+            "12": {
+              "air": 10,
+              "wind": 100,
+              "waves": 36,
+              "rain": 100,
+              "sky": 60
+            },
+            "13": {
+              "air": 10,
+              "wind": 100,
+              "waves": 37,
+              "rain": 100,
+              "sky": 100
+            },
+            "14": {
+              "air": 10,
+              "wind": 100,
+              "waves": 39,
+              "rain": 100,
+              "sky": 60
+            },
+            "15": {
+              "air": 10,
+              "wind": 100,
+              "waves": 39,
+              "rain": 100,
+              "sky": 60
+            },
+            "16": {
+              "air": 0,
+              "wind": 100,
+              "waves": 40,
+              "rain": 100,
+              "sky": 60
+            },
+            "17": {
+              "air": 0,
+              "wind": 100,
+              "waves": 39,
+              "rain": 100,
+              "sky": 60
+            },
+            "18": {
+              "air": 0,
+              "wind": 100,
+              "waves": 41,
+              "rain": 100,
+              "sky": 60
+            }
+          }
+        },
+        "2026-12-05": {
+          "score": 40,
+          "scoreParts": {
+            "water": 17,
+            "air": 20,
+            "wind": 100,
+            "waves": 14,
+            "rain": 100,
+            "sky": 60
+          },
+          "bestHour": 14,
+          "scoreWindow": {
+            "from": 12,
+            "to": 15
+          },
+          "hourParts": {
+            "9": {
+              "air": 0,
+              "wind": 100,
+              "waves": 16,
+              "rain": 100,
+              "sky": 60
+            },
+            "10": {
+              "air": 0,
+              "wind": 100,
+              "waves": 17,
+              "rain": 100,
+              "sky": 40
+            },
+            "11": {
+              "air": 0,
+              "wind": 100,
+              "waves": 15,
+              "rain": 100,
+              "sky": 40
+            },
+            "12": {
+              "air": 10,
+              "wind": 100,
+              "waves": 16,
+              "rain": 100,
+              "sky": 60
+            },
+            "13": {
+              "air": 10,
+              "wind": 100,
               "waves": 13,
               "rain": 100,
               "sky": 60
@@ -2979,37 +3578,30 @@
             "14": {
               "air": 20,
               "wind": 100,
-              "waves": 13,
+              "waves": 14,
               "rain": 100,
               "sky": 60
             },
             "15": {
               "air": 10,
-              "wind": 100,
-              "waves": 12,
+              "wind": 96,
+              "waves": 11,
               "rain": 100,
-              "sky": 60
-            },
-            "16": {
-              "air": 10,
-              "wind": 100,
-              "waves": 13,
-              "rain": 100,
-              "sky": 60
+              "sky": 40
             },
             "17": {
               "air": 0,
-              "wind": 100,
-              "waves": 13,
+              "wind": 95,
+              "waves": 10,
               "rain": 100,
-              "sky": 60
+              "sky": 40
             },
             "18": {
               "air": 0,
-              "wind": 100,
-              "waves": 14,
+              "wind": 97,
+              "waves": 12,
               "rain": 100,
-              "sky": 60
+              "sky": 40
             }
           }
         }
@@ -3018,73 +3610,73 @@
       "hourParts": {
         "9": {
           "air": 0,
-          "wind": 65,
-          "waves": 12,
+          "wind": 100,
+          "waves": 11,
           "rain": 100,
           "sky": 60
         },
         "10": {
           "air": 0,
-          "wind": 69,
+          "wind": 100,
           "waves": 13,
           "rain": 100,
-          "sky": 100
+          "sky": 60
         },
         "11": {
-          "air": 10,
-          "wind": 89,
+          "air": 0,
+          "wind": 97,
           "waves": 12,
           "rain": 100,
-          "sky": 100
+          "sky": 40
         },
         "12": {
-          "air": 20,
-          "wind": 81,
-          "waves": 14,
+          "air": 0,
+          "wind": 100,
+          "waves": 13,
           "rain": 100,
-          "sky": 100
+          "sky": 40
         },
         "13": {
-          "air": 20,
-          "wind": 81,
+          "air": 0,
+          "wind": 100,
           "waves": 12,
           "rain": 100,
-          "sky": 100
+          "sky": 40
         },
         "14": {
-          "air": 30,
-          "wind": 86,
+          "air": 20,
+          "wind": 100,
           "waves": 14,
           "rain": 100,
-          "sky": 100
+          "sky": 60
         },
         "15": {
           "air": 20,
-          "wind": 95,
+          "wind": 100,
           "waves": 14,
           "rain": 100,
           "sky": 60
         },
         "16": {
           "air": 10,
-          "wind": 81,
-          "waves": 15,
+          "wind": 100,
+          "waves": 16,
           "rain": 100,
-          "sky": 40
+          "sky": 60
         },
         "17": {
-          "air": 10,
-          "wind": 90,
-          "waves": 15,
+          "air": 0,
+          "wind": 100,
+          "waves": 16,
           "rain": 100,
           "sky": 40
         },
         "18": {
           "air": 0,
-          "wind": 72,
-          "waves": 16,
+          "wind": 100,
+          "waves": 17,
           "rain": 100,
-          "sky": 60
+          "sky": 40
         }
       },
       "flagYear": 2026,
