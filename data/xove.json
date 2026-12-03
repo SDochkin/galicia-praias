@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T13:20:27Z",
+  "fetchedAt": "2026-12-03T09:36:47Z",
   "beaches": [
     {
       "id": 2021,
@@ -7,8 +7,65 @@
       "name": "Praia de Lago (Sur)",
       "t": 15.0,
       "source": "MeteoGalicia",
-      "trend": "flat",
+      "trend": null,
       "sources": [
+        {
+          "name": "MeteoGalicia",
+          "days": [
+            {
+              "date": "2026-12-02",
+              "t": 15.0,
+              "uv": 2
+            },
+            {
+              "date": "2026-12-03",
+              "t": 15.0,
+              "uv": 2
+            },
+            {
+              "date": "2026-12-04",
+              "t": 15.0,
+              "uv": 1
+            }
+          ],
+          "history": [
+            {
+              "date": "2026-11-25",
+              "t": 15.0,
+              "uv": 1
+            },
+            {
+              "date": "2026-11-26",
+              "t": 15.0,
+              "uv": 2
+            },
+            {
+              "date": "2026-11-27",
+              "t": 15.0,
+              "uv": 2
+            },
+            {
+              "date": "2026-11-28",
+              "t": 15.0,
+              "uv": 2
+            },
+            {
+              "date": "2026-11-29",
+              "t": 15.0,
+              "uv": 2
+            },
+            {
+              "date": "2026-11-30",
+              "t": 15.0,
+              "uv": 2
+            },
+            {
+              "date": "2026-12-01",
+              "t": 15.0,
+              "uv": 2
+            }
+          ]
+        },
         {
           "name": "AEMET",
           "days": [
@@ -57,63 +114,6 @@
           ]
         },
         {
-          "name": "MeteoGalicia",
-          "days": [
-            {
-              "date": "2026-12-02",
-              "t": 15.0,
-              "uv": 2
-            },
-            {
-              "date": "2026-12-03",
-              "t": 15.0,
-              "uv": 2
-            },
-            {
-              "date": "2026-12-04",
-              "t": 15.0,
-              "uv": 1
-            }
-          ],
-          "history": [
-            {
-              "date": "2026-11-25",
-              "t": 15.0,
-              "uv": 1
-            },
-            {
-              "date": "2026-11-26",
-              "t": 15.0,
-              "uv": 2
-            },
-            {
-              "date": "2026-11-27",
-              "t": 15.0,
-              "uv": 2
-            },
-            {
-              "date": "2026-11-28",
-              "t": 15.0,
-              "uv": 2
-            },
-            {
-              "date": "2026-11-29",
-              "t": 15.0,
-              "uv": 2
-            },
-            {
-              "date": "2026-11-30",
-              "t": 15.0,
-              "uv": 2
-            },
-            {
-              "date": "2026-12-01",
-              "t": 15.0,
-              "uv": 2
-            }
-          ]
-        },
-        {
           "name": "Copernicus",
           "days": [
             {
@@ -161,21 +161,21 @@
           ]
         }
       ],
-      "score": 40,
+      "score": 46,
       "scoreParts": {
         "water": 17,
-        "air": 20,
+        "air": 30,
         "wind": 100,
-        "waves": 13,
+        "waves": 15,
         "rain": 100,
-        "sky": 60
+        "sky": 100
       },
       "bestHour": 12,
       "scoreWindow": {
-        "from": 9,
-        "to": 12
+        "from": 11,
+        "to": 14
       },
-      "scoreDay": "2026-12-02",
+      "scoreDay": "2026-12-03",
       "scoreByDay": {
         "2026-12-02": {
           "score": 40,
@@ -447,58 +447,58 @@
         "9": {
           "air": 0,
           "wind": 100,
-          "waves": 11,
+          "waves": 15,
           "rain": 100,
           "sky": 60
         },
         "10": {
           "air": 0,
           "wind": 100,
-          "waves": 13,
+          "waves": 15,
           "rain": 100,
           "sky": 60
         },
         "11": {
-          "air": 10,
+          "air": 20,
           "wind": 100,
-          "waves": 12,
+          "waves": 14,
           "rain": 100,
           "sky": 60
         },
         "12": {
-          "air": 20,
+          "air": 30,
           "wind": 100,
-          "waves": 13,
+          "waves": 15,
           "rain": 100,
-          "sky": 60
+          "sky": 100
         },
         "13": {
-          "air": 0,
+          "air": 30,
           "wind": 100,
-          "waves": 12,
+          "waves": 14,
           "rain": 100,
-          "sky": 40
+          "sky": 100
         },
         "14": {
           "air": 20,
           "wind": 100,
-          "waves": 14,
+          "waves": 15,
           "rain": 100,
           "sky": 60
         },
         "15": {
-          "air": 10,
+          "air": 0,
           "wind": 100,
-          "waves": 14,
+          "waves": 15,
           "rain": 100,
-          "sky": 60
+          "sky": 40
         },
         "16": {
           "air": 0,
           "wind": 100,
           "waves": 16,
           "rain": 100,
-          "sky": 60
+          "sky": 40
         },
         "17": {
           "air": 0,
@@ -510,19 +510,18 @@
         "18": {
           "air": 0,
           "wind": 100,
-          "waves": 17,
+          "waves": 18,
           "rain": 100,
-          "sky": 40
+          "sky": 60
         }
       },
       "tidePort": "Ría de Foz",
       "tideLow": [
-        "04:24",
-        "17:17"
+        "05:33",
+        "18:20"
       ],
       "tideHigh": [
-        "10:53",
-        "23:37"
+        "12:00"
       ]
     },
     {
@@ -531,7 +530,7 @@
       "name": "Praia de Lago (Norte)",
       "t": 15.0,
       "source": "MeteoGalicia",
-      "trend": "flat",
+      "trend": null,
       "sources": [
         {
           "name": "Copernicus",
@@ -638,21 +637,21 @@
           ]
         }
       ],
-      "score": 40,
+      "score": 46,
       "scoreParts": {
         "water": 17,
-        "air": 20,
+        "air": 30,
         "wind": 100,
-        "waves": 13,
+        "waves": 15,
         "rain": 100,
-        "sky": 60
+        "sky": 100
       },
       "bestHour": 12,
       "scoreWindow": {
-        "from": 9,
-        "to": 12
+        "from": 11,
+        "to": 14
       },
-      "scoreDay": "2026-12-02",
+      "scoreDay": "2026-12-03",
       "scoreByDay": {
         "2026-12-02": {
           "score": 40,
@@ -924,58 +923,58 @@
         "9": {
           "air": 0,
           "wind": 100,
-          "waves": 11,
+          "waves": 15,
           "rain": 100,
           "sky": 60
         },
         "10": {
           "air": 0,
           "wind": 100,
-          "waves": 13,
+          "waves": 15,
           "rain": 100,
           "sky": 60
         },
         "11": {
-          "air": 10,
+          "air": 20,
           "wind": 100,
-          "waves": 12,
+          "waves": 14,
           "rain": 100,
           "sky": 60
         },
         "12": {
-          "air": 20,
+          "air": 30,
           "wind": 100,
-          "waves": 13,
+          "waves": 15,
           "rain": 100,
-          "sky": 60
+          "sky": 100
         },
         "13": {
-          "air": 0,
+          "air": 30,
           "wind": 100,
-          "waves": 12,
+          "waves": 14,
           "rain": 100,
-          "sky": 40
+          "sky": 100
         },
         "14": {
           "air": 20,
           "wind": 100,
-          "waves": 14,
+          "waves": 15,
           "rain": 100,
           "sky": 60
         },
         "15": {
-          "air": 10,
+          "air": 0,
           "wind": 100,
-          "waves": 14,
+          "waves": 15,
           "rain": 100,
-          "sky": 60
+          "sky": 40
         },
         "16": {
           "air": 0,
           "wind": 100,
           "waves": 16,
           "rain": 100,
-          "sky": 60
+          "sky": 40
         },
         "17": {
           "air": 0,
@@ -987,19 +986,18 @@
         "18": {
           "air": 0,
           "wind": 100,
-          "waves": 17,
+          "waves": 18,
           "rain": 100,
-          "sky": 40
+          "sky": 60
         }
       },
       "tidePort": "Ría de Foz",
       "tideLow": [
-        "04:24",
-        "17:17"
+        "05:33",
+        "18:20"
       ],
       "tideHigh": [
-        "10:53",
-        "23:37"
+        "12:00"
       ]
     },
     {
@@ -1008,7 +1006,7 @@
       "name": "Praia de Morás",
       "t": 15.0,
       "source": "MeteoGalicia",
-      "trend": "flat",
+      "trend": null,
       "sources": [
         {
           "name": "Copernicus",
@@ -1115,21 +1113,21 @@
           ]
         }
       ],
-      "score": 40,
+      "score": 42,
       "scoreParts": {
         "water": 17,
-        "air": 0,
+        "air": 10,
         "wind": 100,
-        "waves": 12,
+        "waves": 15,
         "rain": 100,
         "sky": 100
       },
-      "bestHour": 11,
+      "bestHour": 12,
       "scoreWindow": {
-        "from": 9,
-        "to": 18
+        "from": 12,
+        "to": 13
       },
-      "scoreDay": "2026-12-02",
+      "scoreDay": "2026-12-03",
       "scoreByDay": {
         "2026-12-02": {
           "score": 40,
@@ -1394,72 +1392,65 @@
         "9": {
           "air": 0,
           "wind": 100,
-          "waves": 11,
+          "waves": 15,
           "rain": 100,
           "sky": 60
         },
         "10": {
           "air": 0,
           "wind": 100,
-          "waves": 13,
+          "waves": 15,
           "rain": 100,
           "sky": 60
         },
         "11": {
           "air": 0,
           "wind": 100,
-          "waves": 12,
-          "rain": 100,
-          "sky": 100
-        },
-        "12": {
-          "air": 0,
-          "wind": 100,
-          "waves": 13,
+          "waves": 14,
           "rain": 100,
           "sky": 60
+        },
+        "12": {
+          "air": 10,
+          "wind": 100,
+          "waves": 15,
+          "rain": 100,
+          "sky": 100
         },
         "13": {
           "air": 0,
           "wind": 100,
-          "waves": 12,
+          "waves": 14,
           "rain": 100,
-          "sky": 40
+          "sky": 100
         },
         "14": {
           "air": 0,
           "wind": 100,
-          "waves": 14,
+          "waves": 15,
           "rain": 100,
           "sky": 60
         },
         "15": {
           "air": 0,
-          "wind": 100,
-          "waves": 14,
+          "wind": 96,
+          "waves": 15,
           "rain": 100,
           "sky": 60
         },
         "16": {
           "air": 0,
-          "wind": 100,
+          "wind": 98,
           "waves": 16,
           "rain": 100,
           "sky": 60
         },
-        "17": {
-          "air": 0,
-          "wind": 100,
-          "waves": 16,
-          "rain": 100,
-          "sky": 40
-        },
         "18": {
-          "air": 10,
-          "wind": 100,
-          "waves": 17,
+          "air": 0,
+          "wind": 97,
+          "waves": 18,
           "rain": 100,
-          "sky": 40
+          "sky": 60
         }
       },
       "higiene": 100,
@@ -1468,12 +1459,11 @@
       "higieneEntero": "10 NMP/100ml",
       "tidePort": "Ría de Foz",
       "tideLow": [
-        "04:24",
-        "17:17"
+        "05:33",
+        "18:20"
       ],
       "tideHigh": [
-        "10:53",
-        "23:37"
+        "12:00"
       ],
       "tramo": "natural"
     },
@@ -1483,7 +1473,7 @@
       "name": "Praia de Portocelo (Sur)",
       "t": 15.0,
       "source": "MeteoGalicia",
-      "trend": "flat",
+      "trend": null,
       "sources": [
         {
           "name": "Copernicus",
@@ -1590,21 +1580,21 @@
           ]
         }
       ],
-      "score": 40,
+      "score": 42,
       "scoreParts": {
         "water": 17,
-        "air": 20,
+        "air": 30,
         "wind": 100,
         "waves": 14,
         "rain": 100,
         "sky": 60
       },
-      "bestHour": 14,
+      "bestHour": 13,
       "scoreWindow": {
-        "from": 14,
-        "to": 18
+        "from": 11,
+        "to": 14
       },
-      "scoreDay": "2026-12-02",
+      "scoreDay": "2026-12-03",
       "scoreByDay": {
         "2026-12-02": {
           "score": 40,
@@ -1876,72 +1866,72 @@
         "9": {
           "air": 0,
           "wind": 100,
-          "waves": 11,
+          "waves": 15,
           "rain": 100,
           "sky": 60
         },
         "10": {
           "air": 0,
           "wind": 100,
-          "waves": 13,
+          "waves": 15,
           "rain": 100,
           "sky": 60
         },
         "11": {
-          "air": 0,
+          "air": 10,
           "wind": 100,
-          "waves": 12,
+          "waves": 14,
           "rain": 100,
           "sky": 60
         },
         "12": {
-          "air": 0,
-          "wind": 100,
-          "waves": 13,
-          "rain": 100,
-          "sky": 40
-        },
-        "13": {
-          "air": 0,
-          "wind": 100,
-          "waves": 12,
-          "rain": 100,
-          "sky": 40
-        },
-        "14": {
           "air": 20,
           "wind": 100,
+          "waves": 15,
+          "rain": 100,
+          "sky": 60
+        },
+        "13": {
+          "air": 30,
+          "wind": 100,
           "waves": 14,
+          "rain": 100,
+          "sky": 60
+        },
+        "14": {
+          "air": 30,
+          "wind": 100,
+          "waves": 15,
           "rain": 100,
           "sky": 60
         },
         "15": {
-          "air": 20,
+          "air": 10,
           "wind": 100,
-          "waves": 14,
+          "waves": 15,
           "rain": 100,
-          "sky": 60
+          "sky": 40
         },
         "16": {
           "air": 0,
-          "wind": 100,
+          "wind": 99,
           "waves": 16,
           "rain": 100,
           "sky": 60
         },
         "17": {
           "air": 0,
-          "wind": 100,
+          "wind": 93,
           "waves": 16,
           "rain": 100,
-          "sky": 40
+          "sky": 60
         },
         "18": {
           "air": 0,
-          "wind": 100,
-          "waves": 17,
+          "wind": 96,
+          "waves": 18,
           "rain": 100,
-          "sky": 40
+          "sky": 60
         }
       },
       "stopName": "PORTOCELO (MARQUESIÑA) (XOVE)",
@@ -1950,12 +1940,11 @@
       "protectedName": "Costa da Mariña occidental",
       "tidePort": "Ría de Foz",
       "tideLow": [
-        "04:24",
-        "17:17"
+        "05:33",
+        "18:20"
       ],
       "tideHigh": [
-        "10:53",
-        "23:37"
+        "12:00"
       ]
     },
     {
@@ -1964,7 +1953,7 @@
       "name": "Praia de Portocelo (Oeste)",
       "t": 15.0,
       "source": "MeteoGalicia",
-      "trend": "flat",
+      "trend": null,
       "sources": [
         {
           "name": "Copernicus",
@@ -2071,21 +2060,21 @@
           ]
         }
       ],
-      "score": 40,
+      "score": 42,
       "scoreParts": {
         "water": 17,
-        "air": 20,
+        "air": 30,
         "wind": 100,
         "waves": 14,
         "rain": 100,
         "sky": 60
       },
-      "bestHour": 14,
+      "bestHour": 13,
       "scoreWindow": {
-        "from": 14,
-        "to": 18
+        "from": 11,
+        "to": 14
       },
-      "scoreDay": "2026-12-02",
+      "scoreDay": "2026-12-03",
       "scoreByDay": {
         "2026-12-02": {
           "score": 40,
@@ -2357,84 +2346,83 @@
         "9": {
           "air": 0,
           "wind": 100,
-          "waves": 11,
+          "waves": 15,
           "rain": 100,
           "sky": 60
         },
         "10": {
           "air": 0,
           "wind": 100,
-          "waves": 13,
+          "waves": 15,
           "rain": 100,
           "sky": 60
         },
         "11": {
-          "air": 0,
+          "air": 10,
           "wind": 100,
-          "waves": 12,
+          "waves": 14,
           "rain": 100,
           "sky": 60
         },
         "12": {
-          "air": 0,
-          "wind": 100,
-          "waves": 13,
-          "rain": 100,
-          "sky": 40
-        },
-        "13": {
-          "air": 0,
-          "wind": 100,
-          "waves": 12,
-          "rain": 100,
-          "sky": 40
-        },
-        "14": {
           "air": 20,
           "wind": 100,
+          "waves": 15,
+          "rain": 100,
+          "sky": 60
+        },
+        "13": {
+          "air": 30,
+          "wind": 100,
           "waves": 14,
+          "rain": 100,
+          "sky": 60
+        },
+        "14": {
+          "air": 30,
+          "wind": 100,
+          "waves": 15,
           "rain": 100,
           "sky": 60
         },
         "15": {
-          "air": 20,
+          "air": 10,
           "wind": 100,
-          "waves": 14,
+          "waves": 15,
           "rain": 100,
-          "sky": 60
+          "sky": 40
         },
         "16": {
           "air": 0,
-          "wind": 100,
+          "wind": 99,
           "waves": 16,
           "rain": 100,
           "sky": 60
         },
         "17": {
           "air": 0,
-          "wind": 100,
+          "wind": 93,
           "waves": 16,
           "rain": 100,
-          "sky": 40
+          "sky": 60
         },
         "18": {
           "air": 0,
-          "wind": 100,
-          "waves": 17,
+          "wind": 96,
+          "waves": 18,
           "rain": 100,
-          "sky": 40
+          "sky": 60
         }
       },
       "stopName": "PORTOCELO (MARQUESIÑA) (XOVE)",
       "protectedName": "Costa da Mariña occidental",
       "tidePort": "Ría de Foz",
       "tideLow": [
-        "04:24",
-        "17:17"
+        "05:33",
+        "18:20"
       ],
       "tideHigh": [
-        "10:53",
-        "23:37"
+        "12:00"
       ]
     },
     {
@@ -2443,7 +2431,7 @@
       "name": "Praia de Muiñelo",
       "t": 15.0,
       "source": "MeteoGalicia",
-      "trend": "flat",
+      "trend": null,
       "sources": [
         {
           "name": "MeteoGalicia",
@@ -2499,6 +2487,53 @@
               "date": "2026-12-01",
               "t": 15.0,
               "uv": 2
+            }
+          ]
+        },
+        {
+          "name": "Copernicus",
+          "days": [
+            {
+              "date": "2026-12-02",
+              "t": 14.6
+            },
+            {
+              "date": "2026-12-03",
+              "t": 14.5
+            },
+            {
+              "date": "2026-12-04",
+              "t": 14.2
+            }
+          ],
+          "history": [
+            {
+              "date": "2026-11-25",
+              "t": 14.6
+            },
+            {
+              "date": "2026-11-26",
+              "t": 14.6
+            },
+            {
+              "date": "2026-11-27",
+              "t": 14.6
+            },
+            {
+              "date": "2026-11-28",
+              "t": 14.6
+            },
+            {
+              "date": "2026-11-29",
+              "t": 14.6
+            },
+            {
+              "date": "2026-11-30",
+              "t": 14.6
+            },
+            {
+              "date": "2026-12-01",
+              "t": 14.6
             }
           ]
         },
@@ -2544,70 +2579,23 @@
               "t": 15.0
             }
           ]
-        },
-        {
-          "name": "Copernicus",
-          "days": [
-            {
-              "date": "2026-12-02",
-              "t": 14.6
-            },
-            {
-              "date": "2026-12-03",
-              "t": 14.5
-            },
-            {
-              "date": "2026-12-04",
-              "t": 14.2
-            }
-          ],
-          "history": [
-            {
-              "date": "2026-11-25",
-              "t": 14.6
-            },
-            {
-              "date": "2026-11-26",
-              "t": 14.6
-            },
-            {
-              "date": "2026-11-27",
-              "t": 14.6
-            },
-            {
-              "date": "2026-11-28",
-              "t": 14.6
-            },
-            {
-              "date": "2026-11-29",
-              "t": 14.6
-            },
-            {
-              "date": "2026-11-30",
-              "t": 14.6
-            },
-            {
-              "date": "2026-12-01",
-              "t": 14.6
-            }
-          ]
         }
       ],
-      "score": 40,
+      "score": 46,
       "scoreParts": {
         "water": 17,
-        "air": 20,
+        "air": 30,
         "wind": 100,
-        "waves": 14,
+        "waves": 15,
         "rain": 100,
-        "sky": 60
+        "sky": 100
       },
-      "bestHour": 14,
+      "bestHour": 12,
       "scoreWindow": {
-        "from": 14,
-        "to": 18
+        "from": 11,
+        "to": 14
       },
-      "scoreDay": "2026-12-02",
+      "scoreDay": "2026-12-03",
       "scoreByDay": {
         "2026-12-02": {
           "score": 40,
@@ -2960,84 +2948,76 @@
         "9": {
           "air": 0,
           "wind": 100,
-          "waves": 11,
+          "waves": 15,
           "rain": 100,
           "sky": 60
         },
         "10": {
           "air": 0,
           "wind": 100,
-          "waves": 13,
+          "waves": 15,
           "rain": 100,
           "sky": 60
         },
         "11": {
-          "air": 0,
-          "wind": 100,
-          "waves": 12,
-          "rain": 100,
-          "sky": 40
-        },
-        "12": {
-          "air": 0,
-          "wind": 100,
-          "waves": 13,
-          "rain": 100,
-          "sky": 40
-        },
-        "13": {
-          "air": 0,
-          "wind": 100,
-          "waves": 12,
-          "rain": 100,
-          "sky": 40
-        },
-        "14": {
           "air": 20,
           "wind": 100,
           "waves": 14,
+          "rain": 100,
+          "sky": 60
+        },
+        "12": {
+          "air": 30,
+          "wind": 100,
+          "waves": 15,
+          "rain": 100,
+          "sky": 100
+        },
+        "13": {
+          "air": 30,
+          "wind": 100,
+          "waves": 14,
+          "rain": 100,
+          "sky": 60
+        },
+        "14": {
+          "air": 30,
+          "wind": 100,
+          "waves": 15,
           "rain": 100,
           "sky": 60
         },
         "15": {
-          "air": 20,
-          "wind": 100,
-          "waves": 14,
-          "rain": 100,
-          "sky": 60
-        },
-        "16": {
           "air": 10,
           "wind": 100,
-          "waves": 16,
+          "waves": 15,
           "rain": 100,
-          "sky": 60
+          "sky": 40
         },
         "17": {
           "air": 0,
           "wind": 100,
           "waves": 16,
           "rain": 100,
-          "sky": 40
+          "sky": 60
         },
         "18": {
           "air": 0,
-          "wind": 100,
-          "waves": 17,
+          "wind": 94,
+          "waves": 18,
           "rain": 100,
-          "sky": 40
+          "sky": 60
         }
       },
       "stopName": "CERANZOS (XOVE)",
       "protectedName": "Costa da Mariña occidental",
       "tidePort": "Ría de Foz",
       "tideLow": [
-        "04:24",
-        "17:17"
+        "05:33",
+        "18:20"
       ],
       "tideHigh": [
-        "10:53",
-        "23:37"
+        "12:00"
       ],
       "tramo": "natural"
     },
@@ -3047,8 +3027,65 @@
       "name": "Praia de Esteiro",
       "t": 15.0,
       "source": "MeteoGalicia",
-      "trend": "flat",
+      "trend": null,
       "sources": [
+        {
+          "name": "MeteoGalicia",
+          "days": [
+            {
+              "date": "2026-12-02",
+              "t": 15.0,
+              "uv": 2
+            },
+            {
+              "date": "2026-12-03",
+              "t": 15.0,
+              "uv": 2
+            },
+            {
+              "date": "2026-12-04",
+              "t": 15.0,
+              "uv": 1
+            }
+          ],
+          "history": [
+            {
+              "date": "2026-11-25",
+              "t": 15.0,
+              "uv": 1
+            },
+            {
+              "date": "2026-11-26",
+              "t": 15.0,
+              "uv": 2
+            },
+            {
+              "date": "2026-11-27",
+              "t": 15.0,
+              "uv": 2
+            },
+            {
+              "date": "2026-11-28",
+              "t": 15.0,
+              "uv": 2
+            },
+            {
+              "date": "2026-11-29",
+              "t": 15.0,
+              "uv": 2
+            },
+            {
+              "date": "2026-11-30",
+              "t": 15.0,
+              "uv": 2
+            },
+            {
+              "date": "2026-12-01",
+              "t": 15.0,
+              "uv": 2
+            }
+          ]
+        },
         {
           "name": "Copernicus",
           "days": [
@@ -3144,63 +3181,6 @@
           ]
         },
         {
-          "name": "MeteoGalicia",
-          "days": [
-            {
-              "date": "2026-12-02",
-              "t": 15.0,
-              "uv": 2
-            },
-            {
-              "date": "2026-12-03",
-              "t": 15.0,
-              "uv": 2
-            },
-            {
-              "date": "2026-12-04",
-              "t": 15.0,
-              "uv": 1
-            }
-          ],
-          "history": [
-            {
-              "date": "2026-11-25",
-              "t": 15.0,
-              "uv": 1
-            },
-            {
-              "date": "2026-11-26",
-              "t": 15.0,
-              "uv": 2
-            },
-            {
-              "date": "2026-11-27",
-              "t": 15.0,
-              "uv": 2
-            },
-            {
-              "date": "2026-11-28",
-              "t": 15.0,
-              "uv": 2
-            },
-            {
-              "date": "2026-11-29",
-              "t": 15.0,
-              "uv": 2
-            },
-            {
-              "date": "2026-11-30",
-              "t": 15.0,
-              "uv": 2
-            },
-            {
-              "date": "2026-12-01",
-              "t": 15.0,
-              "uv": 2
-            }
-          ]
-        },
-        {
           "name": "MeteoSIX",
           "days": [
             {
@@ -3244,21 +3224,21 @@
           ]
         }
       ],
-      "score": 40,
+      "score": 42,
       "scoreParts": {
         "water": 17,
-        "air": 20,
+        "air": 30,
         "wind": 100,
-        "waves": 14,
+        "waves": 15,
         "rain": 100,
         "sky": 60
       },
-      "bestHour": 14,
+      "bestHour": 12,
       "scoreWindow": {
-        "from": 14,
-        "to": 18
+        "from": 11,
+        "to": 16
       },
-      "scoreDay": "2026-12-02",
+      "scoreDay": "2026-12-03",
       "scoreByDay": {
         "2026-12-02": {
           "score": 40,
@@ -3611,49 +3591,49 @@
         "9": {
           "air": 0,
           "wind": 100,
-          "waves": 11,
+          "waves": 15,
           "rain": 100,
           "sky": 60
         },
         "10": {
           "air": 0,
           "wind": 100,
-          "waves": 13,
+          "waves": 15,
           "rain": 100,
           "sky": 60
         },
         "11": {
-          "air": 0,
-          "wind": 97,
-          "waves": 12,
-          "rain": 100,
-          "sky": 40
-        },
-        "12": {
-          "air": 0,
-          "wind": 100,
-          "waves": 13,
-          "rain": 100,
-          "sky": 40
-        },
-        "13": {
-          "air": 0,
-          "wind": 100,
-          "waves": 12,
-          "rain": 100,
-          "sky": 40
-        },
-        "14": {
-          "air": 20,
+          "air": 10,
           "wind": 100,
           "waves": 14,
+          "rain": 100,
+          "sky": 60
+        },
+        "12": {
+          "air": 30,
+          "wind": 100,
+          "waves": 15,
+          "rain": 100,
+          "sky": 60
+        },
+        "13": {
+          "air": 30,
+          "wind": 100,
+          "waves": 14,
+          "rain": 100,
+          "sky": 60
+        },
+        "14": {
+          "air": 30,
+          "wind": 100,
+          "waves": 15,
           "rain": 100,
           "sky": 60
         },
         "15": {
           "air": 20,
           "wind": 100,
-          "waves": 14,
+          "waves": 15,
           "rain": 100,
           "sky": 60
         },
@@ -3669,14 +3649,14 @@
           "wind": 100,
           "waves": 16,
           "rain": 100,
-          "sky": 40
+          "sky": 60
         },
         "18": {
           "air": 0,
-          "wind": 100,
-          "waves": 17,
+          "wind": 96,
+          "waves": 18,
           "rain": 100,
-          "sky": 40
+          "sky": 60
         }
       },
       "flagYear": 2026,
@@ -3690,12 +3670,11 @@
       "protectedName": "Costa da Mariña occidental",
       "tidePort": "Ría de Foz",
       "tideLow": [
-        "04:24",
-        "17:17"
+        "05:33",
+        "18:20"
       ],
       "tideHigh": [
-        "10:53",
-        "23:37"
+        "12:00"
       ],
       "tramo": "natural"
     }
