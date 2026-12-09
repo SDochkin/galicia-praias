@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T01:22:36Z",
+  "fetchedAt": "2026-12-09T01:31:09Z",
   "concellos": [
     {
       "slug": "a-coruna",
@@ -891,27 +891,22 @@
       "trend": "flat",
       "sources": [
         {
-          "name": "MeteoSIX",
+          "name": "MeteoGalicia",
           "days": [
             {
-              "date": "2026-12-08",
-              "t": 15.0
-            },
-            {
               "date": "2026-12-09",
-              "t": 15.0
+              "t": 16.0,
+              "uv": 2
             },
             {
               "date": "2026-12-10",
-              "t": 15.0
+              "t": 15.0,
+              "uv": 1
             },
             {
               "date": "2026-12-11",
-              "t": 15.0
-            },
-            {
-              "date": "2026-12-12",
-              "t": 15.0
+              "t": 15.0,
+              "uv": 2
             }
           ]
         },
@@ -933,22 +928,27 @@
           ]
         },
         {
-          "name": "MeteoGalicia",
+          "name": "MeteoSIX",
           "days": [
             {
+              "date": "2026-12-08",
+              "t": 15.0
+            },
+            {
               "date": "2026-12-09",
-              "t": 16.0,
-              "uv": 2
+              "t": 15.0
             },
             {
               "date": "2026-12-10",
-              "t": 15.0,
-              "uv": 1
+              "t": 15.0
             },
             {
               "date": "2026-12-11",
-              "t": 15.0,
-              "uv": 2
+              "t": 15.0
+            },
+            {
+              "date": "2026-12-12",
+              "t": 15.0
             }
           ]
         }
@@ -966,6 +966,43 @@
       "trend": "flat",
       "sources": [
         {
+          "name": "MeteoGalicia",
+          "days": [
+            {
+              "date": "2026-12-09",
+              "t": 16.0,
+              "uv": 2
+            },
+            {
+              "date": "2026-12-10",
+              "t": 15.0,
+              "uv": 1
+            },
+            {
+              "date": "2026-12-11",
+              "t": 15.0,
+              "uv": 2
+            }
+          ]
+        },
+        {
+          "name": "Copernicus",
+          "days": [
+            {
+              "date": "2026-12-09",
+              "t": 13.3
+            },
+            {
+              "date": "2026-12-10",
+              "t": 14.2
+            },
+            {
+              "date": "2026-12-11",
+              "t": 14.9
+            }
+          ]
+        },
+        {
           "name": "MeteoSIX",
           "days": [
             {
@@ -989,24 +1026,20 @@
               "t": 15.0
             }
           ]
-        },
-        {
-          "name": "Copernicus",
-          "days": [
-            {
-              "date": "2026-12-09",
-              "t": 13.3
-            },
-            {
-              "date": "2026-12-10",
-              "t": 14.2
-            },
-            {
-              "date": "2026-12-11",
-              "t": 14.9
-            }
-          ]
-        },
+        }
+      ],
+      "tramo": "urbano"
+    },
+    {
+      "slug": "praia-do-rostro",
+      "name": "Praia do Rostro",
+      "concello": "Fisterra",
+      "concelloSlug": "fisterra",
+      "t": 16.0,
+      "score": 42,
+      "source": "MeteoGalicia",
+      "trend": "flat",
+      "sources": [
         {
           "name": "MeteoGalicia",
           "days": [
@@ -1023,23 +1056,10 @@
             {
               "date": "2026-12-11",
               "t": 15.0,
-              "uv": 2
+              "uv": 1
             }
           ]
-        }
-      ],
-      "tramo": "urbano"
-    },
-    {
-      "slug": "praia-do-rostro",
-      "name": "Praia do Rostro",
-      "concello": "Fisterra",
-      "concelloSlug": "fisterra",
-      "t": 16.0,
-      "score": 42,
-      "source": "MeteoGalicia",
-      "trend": "flat",
-      "sources": [
+        },
         {
           "name": "Copernicus",
           "days": [
@@ -1056,26 +1076,6 @@
               "t": 15.1
             }
           ]
-        },
-        {
-          "name": "MeteoGalicia",
-          "days": [
-            {
-              "date": "2026-12-09",
-              "t": 16.0,
-              "uv": 2
-            },
-            {
-              "date": "2026-12-10",
-              "t": 15.0,
-              "uv": 1
-            },
-            {
-              "date": "2026-12-11",
-              "t": 15.0,
-              "uv": 1
-            }
-          ]
         }
       ]
     },
@@ -1090,23 +1090,6 @@
       "trend": "flat",
       "sources": [
         {
-          "name": "Copernicus",
-          "days": [
-            {
-              "date": "2026-12-09",
-              "t": 13.8
-            },
-            {
-              "date": "2026-12-10",
-              "t": 14.3
-            },
-            {
-              "date": "2026-12-11",
-              "t": 15.1
-            }
-          ]
-        },
-        {
           "name": "MeteoGalicia",
           "days": [
             {
@@ -1123,6 +1106,23 @@
               "date": "2026-12-11",
               "t": 15.0,
               "uv": 2
+            }
+          ]
+        },
+        {
+          "name": "Copernicus",
+          "days": [
+            {
+              "date": "2026-12-09",
+              "t": 13.8
+            },
+            {
+              "date": "2026-12-10",
+              "t": 14.3
+            },
+            {
+              "date": "2026-12-11",
+              "t": 15.1
             }
           ]
         }
@@ -1140,23 +1140,6 @@
       "trend": "flat",
       "sources": [
         {
-          "name": "Copernicus",
-          "days": [
-            {
-              "date": "2026-12-09",
-              "t": 13.6
-            },
-            {
-              "date": "2026-12-10",
-              "t": 13.9
-            },
-            {
-              "date": "2026-12-11",
-              "t": 14.4
-            }
-          ]
-        },
-        {
           "name": "MeteoGalicia",
           "days": [
             {
@@ -1173,6 +1156,23 @@
               "date": "2026-12-11",
               "t": 15.0,
               "uv": 1
+            }
+          ]
+        },
+        {
+          "name": "Copernicus",
+          "days": [
+            {
+              "date": "2026-12-09",
+              "t": 13.6
+            },
+            {
+              "date": "2026-12-10",
+              "t": 13.9
+            },
+            {
+              "date": "2026-12-11",
+              "t": 14.4
             }
           ]
         }
@@ -1191,23 +1191,6 @@
       "trend": "flat",
       "sources": [
         {
-          "name": "Copernicus",
-          "days": [
-            {
-              "date": "2026-12-09",
-              "t": 13.3
-            },
-            {
-              "date": "2026-12-10",
-              "t": 14.2
-            },
-            {
-              "date": "2026-12-11",
-              "t": 14.9
-            }
-          ]
-        },
-        {
           "name": "MeteoGalicia",
           "days": [
             {
@@ -1226,6 +1209,23 @@
               "uv": 2
             }
           ]
+        },
+        {
+          "name": "Copernicus",
+          "days": [
+            {
+              "date": "2026-12-09",
+              "t": 13.3
+            },
+            {
+              "date": "2026-12-10",
+              "t": 14.2
+            },
+            {
+              "date": "2026-12-11",
+              "t": 14.9
+            }
+          ]
         }
       ],
       "flagYear": 2026,
@@ -1242,27 +1242,22 @@
       "trend": "flat",
       "sources": [
         {
-          "name": "MeteoSIX",
+          "name": "MeteoGalicia",
           "days": [
             {
-              "date": "2026-12-08",
-              "t": 15.0
-            },
-            {
               "date": "2026-12-09",
-              "t": 15.0
+              "t": 15.0,
+              "uv": 2
             },
             {
               "date": "2026-12-10",
-              "t": 15.0
+              "t": 15.0,
+              "uv": 1
             },
             {
               "date": "2026-12-11",
-              "t": 15.0
-            },
-            {
-              "date": "2026-12-12",
-              "t": 15.0
+              "t": 15.0,
+              "uv": 2
             }
           ]
         },
@@ -1284,6 +1279,44 @@
           ]
         },
         {
+          "name": "MeteoSIX",
+          "days": [
+            {
+              "date": "2026-12-08",
+              "t": 15.0
+            },
+            {
+              "date": "2026-12-09",
+              "t": 15.0
+            },
+            {
+              "date": "2026-12-10",
+              "t": 15.0
+            },
+            {
+              "date": "2026-12-11",
+              "t": 15.0
+            },
+            {
+              "date": "2026-12-12",
+              "t": 15.0
+            }
+          ]
+        }
+      ],
+      "flagYear": 2026
+    },
+    {
+      "slug": "praia-abilleira",
+      "name": "Praia Abilleira",
+      "concello": "A Illa de Arousa",
+      "concelloSlug": "a-illa-de-arousa",
+      "t": 15.0,
+      "score": 42,
+      "source": "MeteoGalicia",
+      "trend": "flat",
+      "sources": [
+        {
           "name": "MeteoGalicia",
           "days": [
             {
@@ -1302,20 +1335,24 @@
               "uv": 2
             }
           ]
-        }
-      ],
-      "flagYear": 2026
-    },
-    {
-      "slug": "praia-abilleira",
-      "name": "Praia Abilleira",
-      "concello": "A Illa de Arousa",
-      "concelloSlug": "a-illa-de-arousa",
-      "t": 15.0,
-      "score": 42,
-      "source": "MeteoGalicia",
-      "trend": "flat",
-      "sources": [
+        },
+        {
+          "name": "Copernicus",
+          "days": [
+            {
+              "date": "2026-12-09",
+              "t": 13.7
+            },
+            {
+              "date": "2026-12-10",
+              "t": 13.8
+            },
+            {
+              "date": "2026-12-11",
+              "t": 14.3
+            }
+          ]
+        },
         {
           "name": "MeteoSIX",
           "days": [
@@ -1338,43 +1375,6 @@
             {
               "date": "2026-12-12",
               "t": 14.0
-            }
-          ]
-        },
-        {
-          "name": "Copernicus",
-          "days": [
-            {
-              "date": "2026-12-09",
-              "t": 13.7
-            },
-            {
-              "date": "2026-12-10",
-              "t": 13.8
-            },
-            {
-              "date": "2026-12-11",
-              "t": 14.3
-            }
-          ]
-        },
-        {
-          "name": "MeteoGalicia",
-          "days": [
-            {
-              "date": "2026-12-09",
-              "t": 15.0,
-              "uv": 2
-            },
-            {
-              "date": "2026-12-10",
-              "t": 15.0,
-              "uv": 1
-            },
-            {
-              "date": "2026-12-11",
-              "t": 15.0,
-              "uv": 2
             }
           ]
         }
